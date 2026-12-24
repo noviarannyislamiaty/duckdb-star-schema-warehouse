@@ -1,0 +1,6 @@
+store_id,store_name,city,region,channel,opened_date
+S01,Larkspur & Pine Riverside,Portland,OR,retail,2019-03-01
+S02,Larkspur & Pine Old Town,Austin,TX,retail,2020-06-15
+S03,Larkspur & Pine Harbourfront,Halifax,NS,retail,2021-04-10
+S04,Larkspur & Pine Northgate,Leeds,ENG,retail,2022-09-01
+WEB,Larkspur & Pine Online,n/a,n/a,online,2018-01-01

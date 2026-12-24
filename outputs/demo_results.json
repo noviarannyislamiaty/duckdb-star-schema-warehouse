@@ -1,0 +1,235 @@
+{
+  "raw_rows": {
+    "1": {
+      "stores": 5,
+      "products": 154,
+      "customers": 1370,
+      "orders": 9095,
+      "order_lines": 17247,
+      "returns": 1142
+    },
+    "2": {
+      "stores": 2,
+      "products": 25,
+      "customers": 460,
+      "orders": 3439,
+      "order_lines": 5761,
+      "returns": 393
+    }
+  },
+  "batch1": {
+    "snapshot": {
+      "rows": {
+        "dim_customer": 1331,
+        "dim_product": 150,
+        "dim_store": 5,
+        "dim_date": 1095,
+        "fact_sales": 16962,
+        "fact_returns": 1129
+      },
+      "unknown_customer_fact_rows": 292,
+      "pending_returns": 3,
+      "customers_with_history": 150
+    },
+    "tests": {
+      "PASS": 56,
+      "WARN": 1,
+      "FAIL": 0,
+      "TOTAL": 57
+    },
+    "warn_tests": [
+      "expression_fact_sales_customer_sk______1"
+    ],
+    "build_seconds": 0.349
+  },
+  "batch2": {
+    "snapshot": {
+      "rows": {
+        "dim_customer": 1741,
+        "dim_product": 165,
+        "dim_store": 6,
+        "dim_date": 1095,
+        "fact_sales": 22758,
+        "fact_returns": 1525
+      },
+      "unknown_customer_fact_rows": 0,
+      "pending_returns": 0,
+      "customers_with_history": 317
+    },
+    "tests": {
+      "PASS": 57,
+      "WARN": 0,
+      "FAIL": 0,
+      "TOTAL": 57
+    },
+    "incremental": {
+      "dim_customer": {
+        "processed": 623,
+        "replaced": 213,
+        "total": 1741
+      },
+      "dim_product": {
+        "processed": 25,
+        "replaced": 10,
+        "total": 165
+      },
+      "fact_sales": {
+        "processed": 6754,
+        "replaced": 958,
+        "total": 22758
+      },
+      "fact_returns": {
+        "processed": 418,
+        "replaced": 22,
+        "total": 1525
+      }
+    },
+    "build_seconds": 0.404
+  },
+  "rerun": {
+    "ingested_files": 0,
+    "rows_processed": {
+      "dim_customer": 0,
+      "dim_product": 0,
+      "fact_sales": 0,
+      "fact_returns": 0
+    },
+    "fingerprints_unchanged": true
+  },
+  "full_refresh_matches_incremental": true,
+  "kpis": {
+    "headline": {
+      "net_revenue": 4739412.95,
+      "orders": 11594,
+      "units": 37782,
+      "customers": 1345,
+      "aov": 408.78,
+      "return_rate_value_pct": 5.22,
+      "return_rate_units_pct": 5.5
+    },
+    "by_channel": [
+      {
+        "channel": "retail",
+        "revenue": 2773836.08,
+        "orders": 6723
+      },
+      {
+        "channel": "online",
+        "revenue": 1857835.57,
+        "orders": 4607
+      },
+      {
+        "channel": "popup",
+        "revenue": 107741.3,
+        "orders": 264
+      }
+    ],
+    "by_category": [
+      {
+        "category": "Bedroom",
+        "revenue": 1159689.34,
+        "return_rate_pct": 5.11
+      },
+      {
+        "category": "Kitchen",
+        "revenue": 1057136.42,
+        "return_rate_pct": 4.97
+      },
+      {
+        "category": "Living",
+        "revenue": 1013793.44,
+        "return_rate_pct": 5.74
+      },
+      {
+        "category": "Dining",
+        "revenue": 801995.28,
+        "return_rate_pct": 5.14
+      },
+      {
+        "category": "Bath",
+        "revenue": 706798.47,
+        "return_rate_pct": 5.16
+      }
+    ],
+    "monthly": [
+      {
+        "year_month": "2026-01",
+        "revenue": 400122.87,
+        "orders": 995,
+        "aov": 402.13,
+        "return_rate_pct": 6.68
+      },
+      {
+        "year_month": "2026-02",
+        "revenue": 383306.14,
+        "orders": 907,
+        "aov": 422.61,
+        "return_rate_pct": 5.14
+      },
+      {
+        "year_month": "2026-03",
+        "revenue": 388889.27,
+        "orders": 963,
+        "aov": 403.83,
+        "return_rate_pct": 5.09
+      },
+      {
+        "year_month": "2026-04",
+        "revenue": 359203.36,
+        "orders": 947,
+        "aov": 379.31,
+        "return_rate_pct": 6.84
+      },
+      {
+        "year_month": "2026-05",
+        "revenue": 425984.31,
+        "orders": 1017,
+        "aov": 418.86,
+        "return_rate_pct": 5.29
+      },
+      {
+        "year_month": "2026-06",
+        "revenue": 390309.98,
+        "orders": 920,
+        "aov": 424.25,
+        "return_rate_pct": 5.42
+      },
+      {
+        "year_month": "2026-07",
+        "revenue": 381800.69,
+        "orders": 947,
+        "aov": 403.17,
+        "return_rate_pct": 6.2
+      },
+      {
+        "year_month": "2026-08",
+        "revenue": 423917.1,
+        "orders": 1025,
+        "aov": 413.58,
+        "return_rate_pct": 6.03
+      },
+      {
+        "year_month": "2026-09",
+        "revenue": 418418.66,
+        "orders": 978,
+        "aov": 427.83,
+        "return_rate_pct": 4.41
+      },
+      {
+        "year_month": "2026-10",
+        "revenue": 571798.22,
+        "orders": 1420,
+        "aov": 402.67,
+        "return_rate_pct": 4.53
+      },
+      {
+        "year_month": "2026-11",
+        "revenue": 595662.35,
+        "orders": 1475,
+        "aov": 403.84,
+        "return_rate_pct": 3.29
+      }
+    ]
+  },
+  "total_seconds": 5.4
+}

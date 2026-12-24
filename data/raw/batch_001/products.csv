@@ -1,0 +1,155 @@
+product_id,sku,product_name,category,subcategory,list_price,updated_at
+P0001,LP-KIT-0001,Copper Cookware 1,Kitchen,Cookware,179.52,2025/12/01 00:00:00
+P0002,LP-DIN-0002,Rattan Tableware 2, dining ,Tableware,$178.33,2025-12-01T00:00:00
+P0003,LP-LIV-0003,Oak Cushion 3, living ,Cushions,144.18,2025-12-01 00:00:00
+P0004,LP-KIT-0004,Marble Cookware 4,Kitchen,Cookware,57.16,2025-12-01 00:00:00
+P0005,LP-LIV-0005,Glass Cushion 5,Living,Cushions,$137.33,2025-12-01 00:00:00
+P0006,LP-LIV-0006,Cotton Decor 6,Living,Decor,57.58,2025-12-01 00:00:00
+P0007,LP-BED-0007,Stoneware Bedding 7,Bedroom,Bedding,$183.56,2025-12-01T00:00:00
+P0008,LP-BAT-0008,Copper Accessorie 8,BATH,Accessories,71.02,2025-12-01 00:00:00
+P0009,LP-BED-0009,Linen Bedding 9,Bedroom,Bedding,27.70,2025-12-01T00:00:00
+P0010,LP-BED-0010,Oak Pillow 10,Bedroom,Pillows,147.27,2025-12-01T00:00:00
+P0011,LP-BAT-0011,Ceramic Towel 11,Bath,Towels,233.71,2025-12-01 00:00:00
+P0012,LP-KIT-0012,Rattan Storage 12,Kitchen,Storage,$74.60,2025-12-01 00:00:00
+P0013,LP-LIV-0013,Glass Rug 13,Living,Rugs,141.10,2025-12-01T00:00:00
+P0014,LP-KIT-0014,Woven Cookware 14,Kitchen,Cookware,160.74,2025-12-01 00:00:00
+P0015,LP-KIT-0015,Ceramic Cookware 15, kitchen ,Cookware,208.76,2025/12/01 00:00:00
+P0016,LP-BED-0016,Velvet Pillow 16,Bedroom,Pillows,$154.75,2025-12-01 00:00:00
+P0017,LP-DIN-0017,Rattan Glassware 17, dining ,Glassware,89.13,2025-12-01 00:00:00
+P0018,LP-BED-0018,Rattan Throw 18,Bedroom,Throws, 225.18 ,2025-12-01T00:00:00
+P0019,LP-KIT-0019,Marble Storage 19,Kitchen,Storage,154.58,2025/12/01 00:00:00
+P0020,LP-DIN-0020,Woven Tableware 20,Dining,Tableware,114.17,2025-12-01 00:00:00
+P0021,LP-LIV-0021,Oak Lighting 21,LIVING,Lighting,166.20,2025/12/01 00:00:00
+P0022,LP-DIN-0022,Ceramic Tableware 22,Dining,Tableware,194.38,2025-12-01 00:00:00
+P0023,LP-BED-0023,Cotton Bedding 23,Bedroom,Bedding,55.37,2025-12-01 00:00:00
+P0024,LP-BED-0024,Ceramic Bedding 24,Bedroom,Bedding,159.37,2025-12-01 00:00:00
+P0025,LP-BAT-0025,Copper Towel 25,Bath,Towels,67.98,2025-12-01T00:00:00
+P0026,LP-LIV-0026,Ceramic Rug 26,Living,Rugs,180.80,2025-12-01 00:00:00
+P0027,LP-LIV-0027,Stoneware Decor 27,Living,Decor,90.71,2025-12-01 00:00:00
+P0028,LP-LIV-0028,Oak Decor 28,Living,Decor, 27.27 ,2025-12-01 00:00:00
+P0029,LP-KIT-0029,Rattan Cookware 29,Kitchen,Cookware,$152.82,2025-12-01 00:00:00
+P0030,LP-BAT-0030,Cotton Towel 30, bath ,Towels,96.04,2025-12-01 00:00:00
+P0031,LP-BAT-0031,Oak Accessorie 31,Bath,Accessories,233.23,2025-12-01 00:00:00
+P0032,LP-KIT-0032,Woven Storage 32,Kitchen,Storage,213.04,2025-12-01 00:00:00
+P0033,LP-BED-0033,Stoneware Bedding 33,Bedroom,Bedding,74.68,2025-12-01 00:00:00
+P0034,LP-BAT-0034,Glass Towel 34,Bath,Towels,229.19,2025-12-01 00:00:00
+P0035,LP-BED-0035,Marble Throw 35,Bedroom,Throws,$184.30,2025-12-01 00:00:00
+P0036,LP-KIT-0036,Rattan Storage 36,Kitchen,Storage,75.84,2025-12-01 00:00:00
+P0037,LP-LIV-0037,Stoneware Lighting 37,Living,Lighting,41.76,2025-12-01 00:00:00
+P0038,LP-LIV-0038,Bamboo Cushion 38,Living,Cushions,146.15,2025-12-01 00:00:00
+P0039,LP-KIT-0039,Woven Cookware 39,Kitchen,Cookware,223.41,2025-12-01 00:00:00
+P0040,LP-DIN-0040,Cotton Tableware 40,Dining,Tableware,62.36,2025-12-01 00:00:00
+P0041,LP-KIT-0041,Linen Cookware 41, kitchen ,Cookware,177.27,2025-12-01 00:00:00
+P0042,LP-LIV-0042,Bamboo Lighting 42,Living,Lighting,36.04,2025-12-01 00:00:00
+P0043,LP-LIV-0043,Cotton Lighting 43,Living,Lighting,68.02,2025-12-01 00:00:00
+P0044,LP-BAT-0044,Glass Towel 44, bath ,Towels,223.37,2025-12-01 00:00:00
+P0045,LP-DIN-0045,Rattan Linen 45,Dining,Linen,78.94,2025-12-01 00:00:00
+P0046,LP-BED-0046,Bamboo Pillow 46,Bedroom,Pillows,216.51,2025-12-01 00:00:00
+P0047,LP-KIT-0047,Velvet Cookware 47,KITCHEN,Cookware, 58.58 ,2025-12-01 00:00:00
+P0048,LP-KIT-0048,Cotton Storage 48,Kitchen,Storage,135.62,2025/12/01 00:00:00
+P0049,LP-DIN-0049,Rattan Tableware 49,Dining,Tableware,22.61,2025-12-01 00:00:00
+P0050,LP-KIT-0050,Oak Cookware 50, kitchen ,Cookware,21.77,2025-12-01 00:00:00
+P0051,LP-BED-0051,Woven Bedding 51,Bedroom,Bedding,$126.31,2025-12-01 00:00:00
+P0052,LP-BAT-0052,Glass Towel 52,Bath,Towels,132.18,2025-12-01 00:00:00
+P0053,LP-LIV-0053,Bamboo Decor 53,Living,Decor, 62.86 ,2025-12-01T00:00:00
+P0054,LP-BAT-0054,Rattan Towel 54,Bath,Towels,28.07,2025-12-01 00:00:00
+P0055,LP-BAT-0055,Bamboo Accessorie 55,Bath,Accessories,105.12,2025-12-01 00:00:00
+P0056,LP-KIT-0056,Rattan Storage 56, kitchen ,Storage,$158.91,2025-12-01 00:00:00
+P0057,LP-KIT-0057,Velvet Cookware 57,Kitchen,Cookware,100.21,2025-12-01 00:00:00
+P0058,LP-KIT-0058,Marble Cookware 58,Kitchen,Cookware,50.83,2025/12/01 00:00:00
+P0059,LP-BAT-0059,Woven Towel 59, bath ,Towels,104.72,2025-12-01 00:00:00
+P0060,LP-BAT-0060,Linen Towel 60,Bath,Towels,210.63,2025-12-01 00:00:00
+P0061,LP-BAT-0061,Marble Towel 61, bath ,Towels,17.84,2025-12-01 00:00:00
+P0062,LP-KIT-0062,Copper Cookware 62,Kitchen,Cookware,$222.77,2025-12-01 00:00:00
+P0063,LP-DIN-0063,Copper Glassware 63,Dining,Glassware,119.64,2025-12-01 00:00:00
+P0064,LP-BAT-0064,Oak Towel 64,Bath,Towels,44.53,2025-12-01 00:00:00
+P0065,LP-BAT-0065,Bamboo Accessorie 65,Bath,Accessories,222.81,2025-12-01 00:00:00
+P0066,LP-BED-0066,Glass Pillow 66,BEDROOM,Pillows,169.00,2025-12-01 00:00:00
+P0067,LP-LIV-0067,Woven Decor 67,Living,Decor,42.22,2025/12/01 00:00:00
+P0068,LP-DIN-0068,Marble Tableware 68,DINING,Tableware,141.53,2025-12-01 00:00:00
+P0069,LP-KIT-0069,Oak Storage 69,Kitchen,Storage,79.38,2025-12-01 00:00:00
+P0070,LP-LIV-0070,Marble Decor 70,Living,Decor,123.67,2025-12-01 00:00:00
+P0071,LP-DIN-0071,Linen Tableware 71,Dining,Tableware,$230.82,2025/12/01 00:00:00
+P0072,LP-DIN-0072,Rattan Tableware 72,Dining,Tableware, 145.24 ,2025-12-01 00:00:00
+P0073,LP-DIN-0073,Cotton Glassware 73,Dining,Glassware,34.05,2025-12-01 00:00:00
+P0074,LP-DIN-0074,Cotton Linen 74,Dining,Linen,145.12,2025-12-01 00:00:00
+P0075,LP-KIT-0075,Cotton Utensil 75,Kitchen,Utensils,$159.83,2025-12-01 00:00:00
+P0076,LP-LIV-0076,Copper Rug 76,Living,Rugs,224.72,2025-12-01 00:00:00
+P0077,LP-BED-0077,Stoneware Bedding 77,Bedroom,Bedding,$68.15,2025-12-01 00:00:00
+P0078,LP-BED-0078,Linen Pillow 78,BEDROOM,Pillows,$79.99,2025-12-01 00:00:00
+P0079,LP-KIT-0079,Cotton Utensil 79,Kitchen,Utensils,$151.35,2025-12-01 00:00:00
+P0080,LP-KIT-0080,Marble Cookware 80,Kitchen,Cookware,131.81,2025-12-01T00:00:00
+P0081,LP-BED-0081,Linen Bedding 81,BEDROOM,Bedding,224.38,2025-12-01T00:00:00
+P0082,LP-DIN-0082,Bamboo Glassware 82,Dining,Glassware,72.69,2025-12-01 00:00:00
+P0083,LP-LIV-0083,Rattan Rug 83,Living,Rugs,149.13,2025-12-01 00:00:00
+P0084,LP-LIV-0084,Marble Cushion 84,Living,Cushions,162.28,2025-12-01 00:00:00
+P0085,LP-BED-0085,Stoneware Throw 85,Bedroom,Throws,$30.24,2025-12-01 00:00:00
+P0086,LP-BED-0086,Glass Bedding 86,Bedroom,Bedding,214.19,2025/12/01 00:00:00
+P0087,LP-LIV-0087,Cotton Lighting 87,LIVING,Lighting,$69.73,2025-12-01 00:00:00
+P0088,LP-DIN-0088,Rattan Linen 88,Dining,Linen,$86.23,2025-12-01 00:00:00
+P0089,LP-BED-0089,Oak Throw 89,Bedroom,Throws,120.32,2025-12-01 00:00:00
+P0090,LP-KIT-0090,Woven Storage 90,Kitchen,Storage,105.12,2025-12-01 00:00:00
+P0091,LP-KIT-0091,Stoneware Cookware 91,Kitchen,Cookware,84.05,2025-12-01T00:00:00
+P0092,LP-BED-0092,Marble Bedding 92,Bedroom,Bedding,179.45,2025-12-01 00:00:00
+P0093,LP-BAT-0093,Glass Towel 93,Bath,Towels,$32.18,2025-12-01 00:00:00
+P0094,LP-DIN-0094,Velvet Linen 94,Dining,Linen,14.43,2025-12-01 00:00:00
+P0095,LP-LIV-0095,Oak Lighting 95,Living,Lighting,$106.57,2025-12-01T00:00:00
+P0096,LP-BED-0096,Oak Pillow 96,Bedroom,Pillows,216.36,2025-12-01T00:00:00
+P0097,LP-BED-0097,Rattan Bedding 97,Bedroom,Bedding,165.60,2025-12-01 00:00:00
+P0098,LP-KIT-0098,Ceramic Utensil 98,Kitchen,Utensils,188.55,2025-12-01 00:00:00
+P0099,LP-LIV-0099,Copper Lighting 99,Living,Lighting,222.63,2025-12-01 00:00:00
+P0100,LP-DIN-0100,Oak Tableware 100,Dining,Tableware,212.25,2025-12-01 00:00:00
+P0101,LP-DIN-0101,Ceramic Linen 101,DINING,Linen,$222.33,2025-12-01 00:00:00
+P0102,LP-DIN-0102,Glass Glassware 102,Dining,Glassware,$43.25,2025-12-01 00:00:00
+P0103,LP-KIT-0103,Bamboo Utensil 103,KITCHEN,Utensils,210.09,2025-12-01 00:00:00
+P0104,LP-DIN-0104,Bamboo Tableware 104,DINING,Tableware,197.08,2025-12-01 00:00:00
+P0105,LP-BED-0105,Copper Pillow 105,Bedroom,Pillows,198.01,2025/12/01 00:00:00
+P0106,LP-DIN-0106,Ceramic Tableware 106, dining ,Tableware,160.45,2025-12-01T00:00:00
+P0107,LP-BED-0107,Woven Pillow 107,Bedroom,Pillows, 208.26 ,2025-12-01 00:00:00
+P0108,LP-BED-0108,Rattan Throw 108,Bedroom,Throws,$125.20,2025-12-01 00:00:00
+P0109,LP-LIV-0109,Linen Rug 109, living ,Rugs,225.78,2025-12-01 00:00:00
+P0110,LP-BED-0110,Woven Bedding 110,Bedroom,Bedding, 141.86 ,2025-12-01 00:00:00
+P0111,LP-KIT-0111,Velvet Cookware 111, kitchen ,Cookware,145.60,2025-12-01 00:00:00
+P0112,LP-BED-0112,Marble Pillow 112,Bedroom,Pillows, 147.85 ,2025-12-01 00:00:00
+P0113,LP-KIT-0113,Copper Utensil 113,Kitchen,Utensils,$216.48,2025-12-01T00:00:00
+P0114,LP-BED-0114,Oak Bedding 114,Bedroom,Bedding,171.86,2025-12-01T00:00:00
+P0115,LP-LIV-0115,Linen Lighting 115,Living,Lighting, 91.23 ,2025/12/01 00:00:00
+P0116,LP-BED-0116,Linen Throw 116,Bedroom,Throws,79.46,2025-12-01 00:00:00
+P0117,LP-BED-0117,Ceramic Throw 117,Bedroom,Throws,78.37,2025-12-01 00:00:00
+P0118,LP-BED-0118,Marble Pillow 118, bedroom ,Pillows,169.15,2025-12-01 00:00:00
+P0119,LP-DIN-0119,Ceramic Tableware 119,Dining,Tableware,$104.38,2025-12-01 00:00:00
+P0120,LP-DIN-0120,Ceramic Linen 120,Dining,Linen,139.17,2025-12-01 00:00:00
+P0121,LP-LIV-0121,Copper Cushion 121,Living,Cushions,77.11,2025-12-01 00:00:00
+P0122,LP-BAT-0122,Bamboo Accessorie 122,Bath,Accessories, 114.81 ,2025/12/01 00:00:00
+P0123,LP-DIN-0123,Glass Linen 123,Dining,Linen,116.73,2025-12-01 00:00:00
+P0124,LP-DIN-0124,Marble Linen 124,Dining,Linen,25.84,2025-12-01 00:00:00
+P0125,LP-LIV-0125,Copper Rug 125,Living,Rugs,27.85,2025-12-01 00:00:00
+P0126,LP-BED-0126,Stoneware Bedding 126,Bedroom,Bedding,194.74,2025-12-01 00:00:00
+P0127,LP-KIT-0127,Bamboo Cookware 127,Kitchen,Cookware,63.29,2025-12-01 00:00:00
+P0128,LP-LIV-0128,Rattan Cushion 128,Living,Cushions,112.57,2025-12-01 00:00:00
+P0129,LP-LIV-0129,Ceramic Lighting 129,Living,Lighting,174.09,2025-12-01 00:00:00
+P0130,LP-BAT-0130,Rattan Accessorie 130,BATH,Accessories,63.09,2025-12-01 00:00:00
+P0131,LP-KIT-0131,Copper Cookware 131,Kitchen,Cookware,188.15,2025-12-01 00:00:00
+P0132,LP-DIN-0132,Oak Linen 132, dining ,Linen, 127.20 ,2025-12-01 00:00:00
+P0133,LP-LIV-0133,Linen Lighting 133,Living,Lighting, 220.69 ,2025-12-01 00:00:00
+P0134,LP-BAT-0134,Rattan Towel 134, bath ,Towels,193.53,2025-12-01T00:00:00
+P0135,LP-LIV-0135,Bamboo Rug 135,Living,Rugs,228.31,2025-12-01 00:00:00
+P0136,LP-LIV-0136,Marble Decor 136,Living,Decor,200.35,2025-12-01 00:00:00
+P0137,LP-BAT-0137,Bamboo Towel 137,Bath,Towels,$180.02,2025-12-01 00:00:00
+P0138,LP-BAT-0138,Rattan Accessorie 138,Bath,Accessories,$181.92,2025-12-01T00:00:00
+P0139,LP-BED-0139,Copper Throw 139,Bedroom,Throws, 119.40 ,2025/12/01 00:00:00
+P0140,LP-BED-0140,Woven Pillow 140,Bedroom,Pillows, 24.13 ,2025-12-01 00:00:00
+P0141,LP-DIN-0141,Marble Glassware 141,Dining,Glassware,$84.59,2025-12-01 00:00:00
+P0142,LP-KIT-0142,Ceramic Cookware 142,Kitchen,Cookware,41.29,2025/12/01 00:00:00
+P0143,LP-DIN-0143,Ceramic Linen 143,Dining,Linen,56.06,2025-12-01 00:00:00
+P0144,LP-BAT-0144,Ceramic Accessorie 144,Bath,Accessories,132.97,2025/12/01 00:00:00
+P0145,LP-KIT-0145,Ceramic Cookware 145,Kitchen,Cookware,200.90,2025-12-01 00:00:00
+P0146,LP-LIV-0146,Cotton Cushion 146,Living,Cushions, 206.48 ,2025-12-01 00:00:00
+P0147,LP-BAT-0147,Velvet Accessorie 147,Bath,Accessories,7.38,2025-12-01T00:00:00
+P0148,LP-BED-0148,Ceramic Pillow 148,Bedroom,Pillows,205.71,2025-12-01 00:00:00
+P0149,LP-LIV-0149,Woven Lighting 149, living ,Lighting,120.25,2025-12-01T00:00:00
+P0150,LP-BAT-0150,Velvet Accessorie 150,Bath,Accessories, 12.79 ,2025-12-01T00:00:00
+P0030,LP-BAT-0030,Cotton Towel 30, bath ,Towels,96.04,2025-12-01 00:00:00
+P0120,LP-DIN-0120,Ceramic Linen 120,Dining,Linen,139.17,2025-12-01 00:00:00
+P0020,LP-DIN-0020,Woven Tableware 20,Dining,Tableware,114.17,2025-12-01 00:00:00
+P0037,LP-LIV-0037,Stoneware Lighting 37,Living,Lighting,41.76,2025-12-01 00:00:00

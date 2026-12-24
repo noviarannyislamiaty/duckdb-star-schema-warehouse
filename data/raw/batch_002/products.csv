@@ -1,0 +1,26 @@
+product_id,sku,product_name,category,subcategory,list_price,updated_at
+P0058,LP-KIT-0058,Marble Cookware 58,Kitchen,Cookware,54.90,2026/10/01 09:00:00
+P0102,LP-DIN-0102,Glass Glassware 102,Dining,Glassware,46.71,2026-10-01 09:00:00
+P0143,LP-DIN-0143,Ceramic Linen 143,Dining,Linen,60.54,2026-10-01 09:00:00
+P0094,LP-DIN-0094,Velvet Linen 94,Dining,Linen,15.58,2026-10-01 09:00:00
+P0024,LP-BED-0024,Ceramic Bedding 24,Bedroom,Bedding,172.12,2026-10-01T09:00:00
+P0004,LP-KIT-0004,Marble Cookware 4,Kitchen,Cookware,61.73,2026-10-01 09:00:00
+P0068,LP-DIN-0068,Marble Tableware 68,Dining,Tableware,152.85,2026-10-01 09:00:00
+P0138,LP-BAT-0138,Rattan Accessorie 138,Bath,Accessories,196.47,2026/10/01 09:00:00
+P0032,LP-KIT-0032,Woven Storage 32,Kitchen,Storage,230.08,2026-10-01 09:00:00
+P0117,LP-BED-0117,Ceramic Throw 117,Bedroom,Throws,84.64,2026-10-01 09:00:00
+P0151,LP-BAT-0151,Linen Towels 151 (AW26),Bath,Towels,60.94,2026-10-01 09:00:00
+P0152,LP-BED-0152,Glass Throws 152 (AW26),Bedroom,Throws,168.98,2026-10-01 09:00:00
+P0153,LP-DIN-0153,Rattan Glassware 153 (AW26),Dining,Glassware,29.17,2026-10-01 09:00:00
+P0154,LP-BED-0154,Glass Bedding 154 (AW26),Bedroom,Bedding,92.70,2026-10-01T09:00:00
+P0155,LP-BED-0155,Rattan Bedding 155 (AW26),Bedroom,Bedding, 91.96 ,2026-10-01 09:00:00
+P0156,LP-KIT-0156,Woven Utensils 156 (AW26),Kitchen,Utensils,50.42,2026/10/01 09:00:00
+P0157,LP-BAT-0157,Rattan Towels 157 (AW26),Bath,Towels,55.63,2026-10-01T09:00:00
+P0158,LP-KIT-0158,Copper Utensils 158 (AW26),Kitchen,Utensils,$237.38,2026-10-01 09:00:00
+P0159,LP-LIV-0159,Cotton Lighting 159 (AW26),Living,Lighting,$56.53,2026-10-01 09:00:00
+P0160,LP-DIN-0160,Oak Linen 160 (AW26),Dining,Linen, 70.88 ,2026-10-01T09:00:00
+P0161,LP-LIV-0161,Stoneware Rugs 161 (AW26),Living,Rugs,$31.72,2026-10-01 09:00:00
+P0162,LP-BED-0162,Cotton Bedding 162 (AW26),Bedroom,Bedding,81.76,2026-10-01 09:00:00
+P0163,LP-BAT-0163,Glass Towels 163 (AW26),Bath,Towels,20.87,2026-10-01 09:00:00
+P0164,LP-LIV-0164,Bamboo Cushions 164 (AW26),Living,Cushions, 123.90 ,2026-10-01 09:00:00
+P0165,LP-LIV-0165,Bamboo Rugs 165 (AW26),Living,Rugs,156.54,2026-10-01T09:00:00

@@ -1,0 +1,75 @@
+{
+  "dim_customer": {
+    "columns": {
+      "customer_sk": ["unique", "not_null"],
+      "customer_id": ["not_null"],
+      "valid_from": ["not_null"],
+      "valid_to": ["not_null"],
+      "is_current": ["not_null"],
+      "country_code": [{"accepted_values": ["US", "CA", "GB", "UNKNOWN"]}],
+      "segment": [{"accepted_values": ["consumer", "trade", "unknown"]}]
+    },
+    "tests": [
+      {"scd2_one_current": {"key": "customer_id", "current": "is_current"}},
+      {"scd2_no_overlap_or_gap": {"key": "customer_id", "from": "valid_from", "to": "valid_to"}},
+      {"expression": "valid_from < valid_to"},
+      {"unique_combination": ["customer_id", "valid_from"]}
+    ]
+  },
+  "dim_product": {
+    "columns": {
+      "product_sk": ["unique", "not_null"],
+      "product_id": ["unique", "not_null"],
+      "category": [{"accepted_values": ["Kitchen", "Dining", "Bedroom", "Bath", "Living"]}],
+      "list_price": ["not_null"]
+    },
+    "tests": [{"expression": "list_price > 0"}]
+  },
+  "dim_store": {
+    "columns": {
+      "store_key": ["unique", "not_null"],
+      "channel": [{"accepted_values": ["retail", "online", "popup"]}]
+    }
+  },
+  "dim_date": {
+    "columns": {
+      "date_key": ["unique", "not_null"],
+      "full_date": ["unique", "not_null"]
+    }
+  },
+  "fact_sales": {
+    "columns": {
+      "order_line_id": ["unique", "not_null"],
+      "order_id": ["not_null"],
+      "customer_sk": ["not_null", {"relationships": {"to": "dim_customer", "field": "customer_sk"}}],
+      "product_sk": ["not_null", {"relationships": {"to": "dim_product", "field": "product_sk"}}],
+      "store_key": ["not_null", {"relationships": {"to": "dim_store", "field": "store_key"}}],
+      "date_key": ["not_null", {"relationships": {"to": "dim_date", "field": "date_key"}}],
+      "order_status": [{"accepted_values": ["placed", "shipped", "delivered", "cancelled"]}],
+      "quantity": ["not_null"],
+      "unit_price": ["not_null"],
+      "net_amount": ["not_null"]
+    },
+    "tests": [
+      {"expression": "quantity > 0"},
+      {"expression": "net_amount <= gross_amount"},
+      {"expression": "discount_pct between 0 and 0.5"},
+      {"scd2_point_in_time": {"dim": "dim_customer", "sk": "customer_sk", "ts": "order_ts"}},
+      {"expression": "customer_sk <> '-1'", "severity": "warn"}
+    ]
+  },
+  "fact_returns": {
+    "columns": {
+      "return_id": ["unique", "not_null"],
+      "order_line_id": ["not_null", {"relationships": {"to": "fact_sales", "field": "order_line_id"}}],
+      "customer_sk": [{"relationships": {"to": "dim_customer", "field": "customer_sk"}}],
+      "return_date_key": ["not_null", {"relationships": {"to": "dim_date", "field": "date_key"}}],
+      "reason": [{"accepted_values": ["damaged", "wrong_item", "changed_mind", "not_as_described", "late_delivery"]}]
+    },
+    "tests": [
+      {"expression": "qty_returned > 0"},
+      {"expression": "return_date_key >= order_date_key"},
+      {"expression": "refund_amount >= 0"}
+    ]
+  }
+}

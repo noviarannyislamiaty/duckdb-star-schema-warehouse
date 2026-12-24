@@ -1,0 +1,461 @@
+customer_id,first_name,last_name,email,address,city,region,postcode,country,segment,signup_ts,updated_at
+C00948,Casey,Wren,casey.wren948@example.com,883 Hazel Rd,Leeds,ENG,33584,United Kingdom,consumer,2025/01/05 03:14:47,2025-01-05 03:14:47
+C00909,Dana,Stone,dana.stone909@example.com,953 Juniper Dr,Austin,TX,50383, united states ,consumer,2025-01-05T23:40:59,2025-01-05 23:40:59
+C00551,Dana,Moss,dana.moss551@example.com,868 Cedar Ave,Bristol,ENG,48559,GB,consumer,2025/02/18 11:25:01,2025-02-18 11:25:01
+C00658,Sasha,Lane,sasha.lane658@example.com,931 Birch Ln,Portland,OR,15672,US,trade,2025-02-21T10:56:25,2025-02-21 10:56:25
+C01165,Emery,Moss,  EMERY.MOSS1165@EXAMPLE.COM ,873 Cedar Ave,Halifax,NS,40369,canada ,consumer,2025-03-16 23:38:39,2025-03-16 23:38:39
+C00542,Ari,Hale,ari.hale542@example.com,31 Harbor Rd,Raleigh,NC,72303,USA,trade,2025-03-29 16:22:02,2025-03-29T16:22:02
+C00741,Kai,Pike,kai.pike741@example.com,788 Laurel St,Portland,OR,12132, united states ,consumer,2025-03-30 11:54:41,2025-03-30 11:54:41
+C00562,Jules,Yates,jules.yates562@example.com,362 Birch Ln,Raleigh,NC,47907,US,consumer,2025/05/11 02:34:42,2025-05-11 02:34:42
+C00019,Emery,Shaw,emery.shaw19@example.com,415 Maple St,Portland,OR,52568, united states ,consumer,2025-05-14 11:56:53,2025-05-14 11:56:53
+C00367,Noor,Yates,noor.yates367@example.com,662 Hazel Rd,Austin,TX,20744,us,consumer,2025/08/06 23:03:36,2025-08-06 23:03:36
+C00629,Sage,Yates,  SAGE.YATES629@EXAMPLE.COM ,789 Maple St,Calgary,AB,29443,Canada,consumer,2025-10-02 06:39:02,2025-10-02T06:39:02
+C00514,Quinn,Vale,quinn.vale514@example.com,990 Aspen Pl,Austin,TX,85886,United States,consumer,2025-10-07 18:24:10,2025-10-07 18:24:10
+C00735,Dana,Reed,dana.reed735@example.com,502 Aspen Pl,Halifax,NS,60867,Canada,consumer,2026-01-06 01:28:46,2026/01/06 01:28:46
+C00956,Morgan,Wren,morgan.wren956@example.com,649 Elm Way,Denver,CO,58777,United States,consumer,2026-03-14 19:03:04,2026-03-14T19:03:04
+C00984,Sasha,Hart,sasha.hart984@example.com,695 Willow Ct,Portland,OR,66317,US,consumer,2026-04-09 18:30:18,2026/04/09 18:30:18
+C00036,Quinn,Thorne,quinn.thorne36@example.com,374 Elm Way,Raleigh,NC,68222,us,consumer,2026-04-20 06:19:25,2026-04-20 06:19:25
+C00206,Noor,Hart,noor.hart206@example.com,30 Aspen Pl,Calgary,AB,14485,CA,consumer,2025-05-27 12:37:33,2026-07-02 06:05:39
+C00953,Jordan,Brook,  JORDAN.BROOK953@EXAMPLE.COM ,209 Birch Ln,Calgary,AB,62907,canada ,consumer,2025-04-15 05:49:06,2026-07-02 10:55:45
+C00523,Casey,Hale,casey.hale523@example.com,781 Maple St,Calgary,AB,18019,canada ,consumer,2025-01-23 14:47:14,2026-07-07T19:22:06
+C00865,Remy,Vale,remy.vale865@example.com,48 Laurel St,Raleigh,NC,59418,United States,consumer,2025-06-06T16:00:41,2026-07-08T00:10:09
+C00398,Quinn,Lane,quinn.lane398@example.com,959 Laurel St,Halifax,NS,29841,canada ,consumer,2025-03-09T10:52:02,2026-07-09 08:53:01
+C00281,Casey,Hart,casey.hart281@example.com,901 Harbor Rd,Calgary,AB,31282,Canada,consumer,2025-05-18 22:23:59,2026/07/09 19:35:47
+C00076,Remy,Thorne,remy.thorne76@example.com,622 Cedar Ave,Denver,CO,50970, united states ,consumer,2026-07-12T23:15:17,2026-07-12 23:15:17
+C00015,Sasha,Gale,sasha.gale15@example.com,637 Willow Ct,Denver,CO,13732,US,consumer,2025-01-06 23:17:51,2026-07-19 02:47:27
+C00255,Dana,Frost,dana.frost255@example.com,50 Juniper Dr,Halifax,NS,67438,canada ,consumer,2026-07-24 00:21:53,2026-07-24 00:21:53
+C00026,Noor,Moss,noor.moss26@example.com,474 Hazel Rd,Raleigh,NC,82655,United States,consumer,2026-07-28 22:29:11,2026/07/28 22:29:11
+C00077,Dana,Rowe,dana.rowe77@example.com,888 Birch Ln,Austin,TX,58719,US,consumer,2025-09-05 20:45:04,2026-07-29 22:37:42
+C00245,Ari,Pike,ari.pike245@example.com,162 Harbor Rd,Austin,TX,11958,us,consumer,2025-04-21 08:58:43,2026-07-30 01:18:42
+C00226,Sage,Shaw,sage.shaw226@example.com,844 Cedar Ave,Raleigh,NC,64950,US,consumer,2025-03-16 05:41:04,2026-07-30 23:30:13
+C00901,Avery,Hart,avery.hart901@example.com,415 Juniper Dr,Bristol,ENG,61727,GB,consumer,2026-07-31 11:29:55,2026-07-31T11:29:55
+C01324,Jordan,Stone,jordan.stone1324@example.com,191 Harbor Rd,Halifax,NS,22004,canada ,consumer,2026/10/01 04:28:30,2026-10-01T04:28:30
+C01222,Morgan,Wren,morgan.wren1222@example.com,689 Birch Ln,Halifax,NS,52922,CA,trade,2026-10-01T12:32:48,2026/10/01 12:32:48
+C00388,Riley,Gale,riley.gale388@example.com,213 Maple St,Calgary,AB,64306,canada ,trade,2026/03/25 22:27:40,2026/10/01 12:46:11
+C01260,Jordan,Lane,  JORDAN.LANE1260@EXAMPLE.COM ,173 Maple St,Portland,OR,79352,United States,consumer,2026-10-01 14:39:17,2026-10-01 14:39:17
+C01146,Sasha,Thorne,sasha.thorne1146@example.com,915 Laurel St,Denver,CO,71670,United States,consumer,2025/12/29 09:10:12,2026-10-01T16:11:10
+C01377,Jules,Wren,jules.wren1377@example.com,902 Aspen Pl,Portland,OR,32882,us,consumer,2026/10/01 16:42:43,2026-10-01T16:42:43
+C00080,Remy,Thorne,remy.thorne80@example.com,971 Hazel Rd,Calgary,AB,43795,canada ,trade,2025-11-02 10:33:56,2026-10-01 17:12:37
+C01393,Sage,Rowe,sage.rowe1393@example.com,555 Harbor Rd,Leeds,ENG,35035,GB,consumer,2026-10-02 03:23:09,2026-10-02 03:23:09
+C01232,Jordan,Rowe,jordan.rowe1232@example.com,222 Hazel Rd,Leeds,ENG,33689,GB,trade,2026-10-02 04:07:49,2026-10-02 04:07:49
+C00344,Morgan,Vale,morgan.vale344@example.com,351 Elm Way,Portland,OR,50541, united states ,consumer,2025-02-01T00:32:47,2026/10/02 10:09:51
+C01255,Hayden,Vale,hayden.vale1255@example.com,616 Cedar Ave,Austin,TX,33755,us,consumer,2026-10-02 10:21:19,2026-10-02 10:21:19
+C00949,Ari,Reed,ari.reed949@example.com,390 Juniper Dr,Portland,OR,62469,USA,consumer,2025-05-06T05:10:37,2026-10-02 14:37:17
+C00630,Quinn,Vale,quinn.vale630@example.com,33 Laurel St,Raleigh,NC,52869,us,consumer,2025-04-30 05:09:50,2026-10-02 14:45:06
+C01400,Casey,Thorne,casey.thorne1400@example.com,248 Hazel Rd,Calgary,AB,71509,CA,trade,2026/10/02 16:00:41,2026-10-02 16:00:41
+C01292,Avery,Lane,avery.lane1292@example.com,878 Elm Way,Portland,OR,92350, united states ,trade,2026/10/02 17:00:19,2026-10-02 17:00:19
+C01283,Emery,Wren,emery.wren1283@example.com,206 Cedar Ave,Calgary,AB,77924,Canada,consumer,2026/10/02 17:35:16,2026/10/02 17:35:16
+C01364,Remy,Hart,  REMY.HART1364@EXAMPLE.COM ,42 Elm Way,Halifax,NS,87289,Canada,trade,2026-10-02 17:56:58,2026-10-02T17:56:58
+C01379,Morgan,Wren,morgan.wren1379@example.com,695 Juniper Dr,Calgary,AB,13918,canada ,consumer,2026-10-02 19:17:45,2026-10-02T19:17:45
+C00649,Quinn,Lane,quinn.lane649@example.com,231 Willow Ct,Portland,OR,65987,United States,consumer,2025-08-14 03:18:40,2026-10-02 20:58:26
+C01396,Rowan,Gale,rowan.gale1396@example.com,651 Hazel Rd,Raleigh,NC,87769,USA,trade,2026/10/03 00:47:15,2026-10-03 00:47:15
+C00163,Remy,Brook,remy.brook163@example.com,791 Harbor Rd,Halifax,NS,51151,canada ,consumer,2025-03-30 11:01:22,2026-10-03T03:55:06
+C00878,Tatum,Wren,tatum.wren878@example.com,570 Aspen Pl,Denver,CO,40765,us,trade,2026/05/30 14:38:22,2026-10-03 07:32:43
+C00413,Jules,Hale,jules.hale413@example.com,902 Willow Ct,Halifax,NS,83864,Canada,consumer,2026-03-28T06:46:41,2026-10-03 13:26:44
+C00174,Hayden,Thorne,hayden.thorne174@example.com,899 Aspen Pl,Austin,TX,26136,US,consumer,2026-05-13 11:23:29,2026-10-03 16:36:19
+C01380,Jules,Shaw,jules.shaw1380@example.com,591 Maple St,Portland,OR,96063, united states ,consumer,2026-10-04 01:24:44,2026-10-04 01:24:44
+C01378,Sage,Thorne,sage.thorne1378@example.com,24 Hazel Rd,Denver,CO,72878,United States,consumer,2026-10-04 01:43:51,2026-10-04 01:43:51
+C01093,Noor,Thorne,noor.thorne1093@example.com,152 Laurel St,Halifax,NS,47805,canada ,trade,2025-07-14 06:04:27,2026-10-04 12:17:27
+C01274,Rowan,Reed,rowan.reed1274@example.com,914 Elm Way,Austin,TX,51983,United States,trade,2026-10-04 13:00:31,2026/10/04 13:00:31
+C01321,Ari,Reed,ari.reed1321@example.com,826 Harbor Rd,Halifax,NS,41845,Canada,consumer,2026-10-04 14:41:57,2026-10-04 14:41:57
+C00190,Sasha,Reed,sasha.reed190@example.com,624 Harbor Rd,Austin,TX,60058,us,consumer,2026-05-25 10:47:34,2026-10-04 18:12:57
+C00385,Tatum,Reed,tatum.reed385@example.com,566 Birch Ln,Denver,CO,21974,us,consumer,2026-02-23 21:01:09,2026-10-04 22:44:57
+C01388,Morgan,Hale,morgan.hale1388@example.com,836 Elm Way,Leeds,ENG,61950,UK,consumer,2026-10-04 23:14:16,2026-10-04 23:14:16
+C01213,Noor,Stone,noor.stone1213@example.com,464 Juniper Dr,Denver,CO,82521,USA,consumer,2026-10-05T00:39:49,2026-10-05 00:39:49
+C01284,Casey,Reed,casey.reed1284@example.com,854 Juniper Dr,Portland,OR,34179,United States,consumer,2026-10-05 01:24:37,2026-10-05 01:24:37
+C01240,Tatum,Gale,tatum.gale1240@example.com,634 Harbor Rd,Raleigh,NC,36033,United States,consumer,2026-10-05 12:46:35,2026-10-05T12:46:35
+C01257,Emery,Shaw,emery.shaw1257@example.com,142 Willow Ct,Bristol,ENG,33984,UK,trade,2026-10-05 15:41:19,2026-10-05 15:41:19
+C01309,Quinn,Yates,  QUINN.YATES1309@EXAMPLE.COM ,117 Cedar Ave,Halifax,NS,68314,CA,consumer,2026-10-05 17:05:36,2026-10-05 17:05:36
+C00212,Emery,Moss,emery.moss212@example.com,450 Juniper Dr,Raleigh,NC,36035,United States,consumer,2025-07-09 21:25:58,2026-10-05 19:40:39
+C00189,Tatum,Frost,tatum.frost189@example.com,809 Harbor Rd,Denver,CO,35745, united states ,consumer,2026-03-21 20:33:54,2026-10-06 00:01:53
+C01323,Ari,Moss,ari.moss1323@example.com,647 Willow Ct,Raleigh,NC,97154,us,consumer,2026/10/06 03:18:14,2026/10/06 03:18:14
+C01339,Remy,Shaw,remy.shaw1339@example.com,500 Maple St,Austin,TX,56316,US,trade,2026-10-06 03:30:44,2026-10-06 03:30:44
+C01353,Morgan,Thorne,morgan.thorne1353@example.com,609 Aspen Pl,Leeds,ENG,51168,United Kingdom,trade,2026-10-06T05:31:54,2026-10-06 05:31:54
+C01282,Emery,Gale,emery.gale1282@example.com,877 Hazel Rd,Bristol,ENG,44275,United Kingdom,consumer,2026-10-06 06:24:08,2026-10-06 06:24:08
+C01212,Tatum,Stone,tatum.stone1212@example.com,999 Aspen Pl,Austin,TX,24566,USA,consumer,2026/10/06 20:08:01,2026-10-06 20:08:01
+C01354,Jules,Frost,jules.frost1354@example.com,292 Cedar Ave,Bristol,ENG,86871,UK,consumer,2026-10-07 05:45:17,2026-10-07 05:45:17
+C01008,Tatum,Wren,tatum.wren1008@example.com,212 Hazel Rd,Leeds,ENG,70447,United Kingdom,trade,2026/03/28 18:59:56,2026-10-07T08:01:29
+C01241,Emery,Frost,emery.frost1241@example.com,546 Willow Ct,Denver,CO,62003,us,consumer,2026-10-07 10:59:37,2026-10-07T10:59:37
+C00195,Noor,Hale,  NOOR.HALE195@EXAMPLE.COM ,579 Harbor Rd,Portland,OR,83176,United States,consumer,2026-08-16 01:26:41,2026-10-07 13:22:35
+C01266,Emery,Thorne,emery.thorne1266@example.com,347 Elm Way,Portland,OR,57932,USA,consumer,2026-10-07 20:43:16,2026-10-07T20:43:16
+C01355,Avery,Reed,  AVERY.REED1355@EXAMPLE.COM ,566 Aspen Pl,Denver,CO,58342, united states ,consumer,2026-10-07 21:09:14,2026-10-07 21:09:14
+C01253,Noor,Gale,noor.gale1253@example.com,584 Laurel St,Halifax,NS,63364,canada ,consumer,2026-10-08 00:02:37,2026-10-08 00:02:37
+C01206,Sasha,Frost,sasha.frost1206@example.com,433 Willow Ct,Bristol,ENG,96665,United Kingdom,consumer,2026-10-08 01:11:41,2026-10-08 01:11:41
+C01384,Remy,Vale,remy.vale1384@example.com,744 Laurel St,Denver,CO,80879,US,consumer,2026-10-08 01:44:52,2026-10-08 01:44:52
+C00059,Kai,Lane,kai.lane59@example.com,165 Willow Ct,Leeds,ENG,72872,United Kingdom,consumer,2025-05-05 06:22:07,2026-10-08 06:25:38
+C01334,Jules,Thorne,jules.thorne1334@example.com,475 Aspen Pl,Raleigh,NC,69267,US,consumer,2026-10-08 09:53:26,2026-10-08 09:53:26
+C01286,Sasha,Wren,sasha.wren1286@example.com,45 Hazel Rd,Calgary,AB,11862,CA,consumer,2026-10-08 09:55:14,2026-10-08T09:55:14
+C01280,Jules,Stone,jules.stone1280@example.com,653 Harbor Rd,Portland,OR,25109,US,consumer,2026-10-08 17:09:34,2026-10-08 17:09:34
+C00453,Morgan,Thorne,morgan.thorne453@example.com,989 Harbor Rd,Raleigh,NC,35119,United States,consumer,2025/01/01 13:25:06,2026-10-08 17:44:36
+C00832,Rowan,Wren,rowan.wren832@example.com,969 Maple St,Raleigh,NC,52601, united states ,consumer,2026-04-11 20:22:46,2026-10-08 20:35:31
+C01328,Casey,Moss,casey.moss1328@example.com,869 Willow Ct,Leeds,ENG,39847,UK,consumer,2026-10-08 21:14:13,2026-10-08 21:14:13
+C01389,Casey,Lane,casey.lane1389@example.com,261 Laurel St,Leeds,ENG,97115,United Kingdom,consumer,2026-10-08 23:53:29,2026-10-08 23:53:29
+C01215,Dana,Stone,dana.stone1215@example.com,553 Elm Way,Calgary,AB,79582,Canada,consumer,2026-10-09 02:16:54,2026-10-09 02:16:54
+C00004,Jules,Rowe,jules.rowe4@example.com,252 Willow Ct,Raleigh,NC,85069,United States,trade,2026-06-01T14:30:33,2026-10-09T14:04:00
+C01237,Casey,Moss,casey.moss1237@example.com,637 Aspen Pl,Bristol,ENG,93817,United Kingdom,trade,2026-10-10 00:55:46,2026-10-10 00:55:46
+C01261,Emery,Gale,emery.gale1261@example.com,880 Harbor Rd,Denver,CO,32595,US,consumer,2026-10-10 03:35:51,2026-10-10 03:35:51
+C00713,Sasha,Shaw,sasha.shaw713@example.com,745 Cedar Ave,Austin,TX,92958,USA,trade,2025-05-29T00:00:02,2026-10-10 05:22:12
+C01299,Emery,Stone,emery.stone1299@example.com,223 Elm Way,Austin,TX,84499,USA,consumer,2026-10-10 10:43:39,2026-10-10T10:43:39
+C00702,Emery,Gale,  EMERY.GALE702@EXAMPLE.COM ,224 Elm Way,Raleigh,NC,24500, united states ,consumer,2025-10-29T17:37:28,2026-10-10 10:58:45
+C01203,Morgan,Hale,morgan.hale1203@example.com,490 Aspen Pl,Leeds,ENG,84873,UK,consumer,2026-10-10T12:41:27,2026-10-10 12:41:27
+C00952,Morgan,Yates,morgan.yates952@example.com,595 Juniper Dr,Raleigh,NC,64823,USA,consumer,2025-06-12 23:41:30,2026-10-10T14:06:33
+C00358,Tatum,Brook,tatum.brook358@example.com,520 Harbor Rd,Denver,CO,45582,us,consumer,2026-05-08 11:28:04,2026-10-10T15:18:50
+C01214,Sasha,Vale,sasha.vale1214@example.com,146 Elm Way,Leeds,ENG,12191,UK,trade,2026-10-10T15:28:32,2026-10-10 15:28:32
+C01268,Casey,Moss,casey.moss1268@example.com,776 Laurel St,Bristol,ENG,94305,GB,consumer,2026-10-10 18:06:10,2026-10-10T18:06:10
+C00025,Kai,Lane,  KAI.LANE25@EXAMPLE.COM ,370 Birch Ln,Calgary,AB,18559,CA,consumer,2025-01-30 05:02:59,2026-10-10 18:10:14
+C01343,Remy,Moss,remy.moss1343@example.com,379 Juniper Dr,Raleigh,NC,42258,USA,consumer,2026-10-11 04:02:02,2026-10-11 04:02:02
+C00639,Dana,Rowe,dana.rowe639@example.com,515 Laurel St,Bristol,ENG,79796,UK,consumer,2025-01-10T11:15:10,2026-10-11 07:09:22
+C01252,Kai,Hart,kai.hart1252@example.com,722 Cedar Ave,Raleigh,NC,61936,USA,trade,2026-10-11 10:43:51,2026-10-11 10:43:51
+C01362,Tatum,Hart,tatum.hart1362@example.com,491 Maple St,Austin,TX,15528,us,consumer,2026-10-11 15:09:16,2026/10/11 15:09:16
+C00087,Morgan,Stone,morgan.stone87@example.com,894 Cedar Ave,Denver,CO,42094,us,consumer,2026-07-29 05:54:42,2026-10-11 20:00:54
+C00602,Morgan,Yates,  MORGAN.YATES602@EXAMPLE.COM ,750 Maple St,Denver,CO,79634,us,trade,2026-05-16 21:04:38,2026/10/11 21:14:27
+C00708,Riley,Reed,riley.reed708@example.com,818 Laurel St,Austin,TX,21498,us,consumer,2026/06/17 15:22:10,2026-10-11T22:45:33
+C01338,Remy,Rowe,remy.rowe1338@example.com,850 Laurel St,Denver,CO,46394,US,consumer,2026/10/12 01:20:07,2026-10-12 01:20:07
+C01091,Morgan,Wren,morgan.wren1091@example.com,515 Willow Ct,Raleigh,NC,72068,US,consumer,2025-09-12T09:46:59,2026-10-12 07:12:09
+C01291,Quinn,Hale,quinn.hale1291@example.com,147 Harbor Rd,Portland,OR,99694,United States,consumer,2026-10-12 08:14:09,2026/10/12 08:14:09
+C01345,Rowan,Stone,  ROWAN.STONE1345@EXAMPLE.COM ,726 Hazel Rd,Austin,TX,89873,United States,consumer,2026-10-12 12:08:45,2026-10-12 12:08:45
+C01361,Rowan,Thorne,rowan.thorne1361@example.com,782 Birch Ln,Leeds,ENG,39805,United Kingdom,consumer,2026-10-12 14:45:51,2026-10-12 14:45:51
+C00002,Morgan,Frost,morgan.frost2@example.com,366 Aspen Pl,Austin,TX,70204,USA,consumer,2025/12/19 09:52:06,2026-10-12 15:40:05
+C01399,Remy,Moss,remy.moss1399@example.com,557 Harbor Rd,Denver,CO,20874,us,trade,2026-10-12 21:53:58,2026-10-12 21:53:58
+C01242,Casey,Gale,casey.gale1242@example.com,231 Aspen Pl,Bristol,ENG,15344,UK,consumer,2026-10-12 22:29:54,2026-10-12T22:29:54
+C01348,Rowan,Frost,  ROWAN.FROST1348@EXAMPLE.COM ,869 Maple St,Denver,CO,72094,US,consumer,2026-10-12T23:17:35,2026-10-12 23:17:35
+C01220,Sage,Rowe,sage.rowe1220@example.com,401 Hazel Rd,Bristol,ENG,35345,GB,consumer,2026-10-13 01:36:31,2026-10-13 01:36:31
+C01394,Noor,Reed,noor.reed1394@example.com,848 Harbor Rd,Austin,TX,18784, united states ,consumer,2026-10-13T07:16:18,2026-10-13 07:16:18
+C01295,Jules,Pike,jules.pike1295@example.com,294 Cedar Ave,Leeds,ENG,60915,GB,consumer,2026-10-13 11:40:20,2026-10-13 11:40:20
+C01259,Dana,Moss,dana.moss1259@example.com,770 Harbor Rd,Raleigh,NC,78664,us,consumer,2026/10/13 12:19:16,2026-10-13 12:19:16
+C00993,Casey,Shaw,casey.shaw993@example.com,274 Aspen Pl,Denver,CO,88522,us,consumer,2025-09-17 15:28:15,2026-10-13T15:22:44
+C01351,Noor,Brook,noor.brook1351@example.com,718 Maple St,Calgary,AB,49082,canada ,trade,2026-10-13 16:04:22,2026/10/13 16:04:22
+C01366,Emery,Wren,emery.wren1366@example.com,938 Hazel Rd,Leeds,ENG,46885,GB,consumer,2026-10-13 21:30:03,2026-10-13 21:30:03
+C00279,Sasha,Hart,sasha.hart279@example.com,342 Willow Ct,Calgary,AB,51333,canada ,consumer,2025-07-13 18:50:08,2026-10-15 02:50:35
+C00835,Ari,Rowe,ari.rowe835@example.com,777 Hazel Rd,Calgary,AB,24651,canada ,consumer,2025-01-08 16:24:07,2026-10-15 05:10:00
+C01312,Ari,Moss,ari.moss1312@example.com,182 Cedar Ave,Portland,OR,91793, united states ,consumer,2026-10-15 13:38:49,2026-10-15 13:38:49
+C00807,Jules,Hale,jules.hale807@example.com,877 Elm Way,Denver,CO,86595,United States,consumer,2026-01-06 03:08:36,2026/10/15 15:40:42
+C01376,Riley,Frost,riley.frost1376@example.com,305 Maple St,Leeds,ENG,25738,GB,trade,2026/10/15 15:54:50,2026-10-15 15:54:50
+C01272,Tatum,Vale,tatum.vale1272@example.com,548 Maple St,Portland,OR,16187,us,consumer,2026-10-15 16:57:27,2026-10-15 16:57:27
+C01307,Ari,Thorne,ari.thorne1307@example.com,721 Cedar Ave,Denver,CO,47976, united states ,trade,2026-10-15T17:18:02,2026/10/15 17:18:02
+C01374,Avery,Hart,avery.hart1374@example.com,970 Birch Ln,Portland,OR,10001,USA,consumer,2026/10/15 17:32:27,2026-10-15 17:32:27
+C00808,Avery,Vale,avery.vale808@example.com,980 Laurel St,Denver,CO,72098,US,trade,2025-03-05 00:43:22,2026-10-16 07:08:44
+C01236,Remy,Moss,remy.moss1236@example.com,632 Laurel St,Bristol,ENG,39828,United Kingdom,consumer,2026-10-16 08:47:20,2026-10-16 08:47:20
+C01349,Avery,Hale,avery.hale1349@example.com,576 Cedar Ave,Raleigh,NC,45750,USA,consumer,2026-10-16 12:52:06,2026/10/16 12:52:06
+C00779,Remy,Wren,remy.wren779@example.com,378 Elm Way,Bristol,ENG,32965,UK,trade,2026/04/02 21:34:41,2026-10-16 17:02:27
+C01234,Dana,Pike,dana.pike1234@example.com,284 Aspen Pl,Leeds,ENG,16265,United Kingdom,consumer,2026-10-16 18:05:03,2026-10-16 18:05:03
+C01305,Jordan,Reed,jordan.reed1305@example.com,22 Maple St,Halifax,NS,16914,Canada,consumer,2026-10-17 02:14:07,2026-10-17 02:14:07
+C00331,Jules,Stone,jules.stone331@example.com,579 Juniper Dr,Bristol,ENG,64446,UK,trade,2025-12-03 04:10:12,2026/10/17 05:31:08
+C01367,Sasha,Rowe,sasha.rowe1367@example.com,773 Hazel Rd,Austin,TX,43590,United States,consumer,2026-10-17T05:42:14,2026-10-17 05:42:14
+C01337,Rowan,Reed,rowan.reed1337@example.com,484 Cedar Ave,Bristol,ENG,45506,GB,consumer,2026-10-17T09:00:02,2026-10-17 09:00:02
+C01301,Casey,Thorne,casey.thorne1301@example.com,53 Elm Way,Raleigh,NC,38465,us,consumer,2026-10-17 09:25:45,2026-10-17 09:25:45
+C00062,Dana,Rowe,dana.rowe62@example.com,423 Willow Ct,Denver,CO,28605,United States,consumer,2026-07-26 09:58:24,2026-10-17T10:41:24
+C00825,Noor,Rowe,  NOOR.ROWE825@EXAMPLE.COM ,180 Aspen Pl,Raleigh,NC,59790, united states ,trade,2026-04-11 16:54:14,2026/10/17 11:04:48
+C01395,Casey,Shaw,casey.shaw1395@example.com,11 Hazel Rd,Raleigh,NC,49349,US,consumer,2026-10-17 15:49:17,2026-10-17 15:49:17
+C01359,Sage,Moss,sage.moss1359@example.com,347 Harbor Rd,Denver,CO,64085,us,consumer,2026-10-17 16:17:30,2026-10-17 16:17:30
+C01319,Emery,Hale,emery.hale1319@example.com,417 Willow Ct,Calgary,AB,27346,canada ,consumer,2026/10/17 19:23:52,2026-10-17 19:23:52
+C00028,Ari,Moss,ari.moss28@example.com,167 Elm Way,Portland,OR,25775, united states ,consumer,2026-02-12 01:20:45,2026-10-18 01:00:18
+C00048,Quinn,Moss,quinn.moss48@example.com,296 Maple St,Raleigh,NC,79817,USA,consumer,2026-01-30 01:16:25,2026-10-18 06:54:00
+C01370,Rowan,Wren,rowan.wren1370@example.com,908 Hazel Rd,Austin,TX,49763, united states ,consumer,2026/10/18 12:31:25,2026-10-18 12:31:25
+C01298,Hayden,Thorne,hayden.thorne1298@example.com,976 Juniper Dr,Raleigh,NC,70754, united states ,trade,2026/10/18 15:34:42,2026-10-18 15:34:42
+C01342,Casey,Stone,casey.stone1342@example.com,743 Willow Ct,Denver,CO,26794, united states ,consumer,2026-10-18T22:34:38,2026-10-18 22:34:38
+C01332,Dana,Moss,dana.moss1332@example.com,462 Willow Ct,Calgary,AB,72973,Canada,consumer,2026-10-18 23:35:52,2026/10/18 23:35:52
+C01276,Noor,Hart,noor.hart1276@example.com,182 Juniper Dr,Calgary,AB,39933,canada ,consumer,2026-10-19 01:09:34,2026-10-19 01:09:34
+C00241,Tatum,Hart,  TATUM.HART241@EXAMPLE.COM ,514 Maple St,Bristol,ENG,89249,United Kingdom,trade,2025-09-25 05:15:38,2026-10-19 01:44:37
+C01262,Remy,Vale,remy.vale1262@example.com,100 Cedar Ave,Calgary,AB,88606,canada ,consumer,2026-10-19 03:56:15,2026-10-19 03:56:15
+C01229,Hayden,Frost,hayden.frost1229@example.com,575 Hazel Rd,Raleigh,NC,84136,US,consumer,2026/10/19 05:51:53,2026-10-19 05:51:53
+C01398,Tatum,Reed,tatum.reed1398@example.com,972 Aspen Pl,Calgary,AB,13581,canada ,trade,2026-10-19 10:41:38,2026-10-19T10:41:38
+C01287,Kai,Vale,kai.vale1287@example.com,206 Maple St,Raleigh,NC,61290,United States,consumer,2026-10-19 10:46:19,2026-10-19 10:46:19
+C00490,Emery,Brook,emery.brook490@example.com,928 Cedar Ave,Portland,OR,78492,USA,trade,2025-08-31T15:14:12,2026-10-19 11:45:54
+C01224,Jules,Stone,jules.stone1224@example.com,897 Birch Ln,Denver,CO,15370,US,consumer,2026/10/19 12:28:54,2026/10/19 12:28:54
+C00666,Noor,Thorne,noor.thorne666@example.com,93 Laurel St,Austin,TX,57167,United States,consumer,2025/02/24 01:36:31,2026-10-19 14:01:05
+C01346,Sage,Yates,sage.yates1346@example.com,321 Laurel St,Leeds,ENG,22528,United Kingdom,trade,2026-10-19 15:33:33,2026-10-19 15:33:33
+C00011,Morgan,Hart,morgan.hart11@example.com,1 Birch Ln,Raleigh,NC,63368,US,consumer,2025-09-22 18:45:42,2026-10-19 22:54:50
+C01372,Ari,Wren,ari.wren1372@example.com,738 Willow Ct,Raleigh,NC,70015, united states ,trade,2026-10-19 23:15:42,2026-10-19 23:15:42
+C01300,Dana,Thorne,dana.thorne1300@example.com,660 Birch Ln,Bristol,ENG,37985,UK,trade,2026/10/20 01:40:46,2026-10-20 01:40:46
+C01390,Ari,Yates,ari.yates1390@example.com,750 Willow Ct,Calgary,AB,81886,Canada,consumer,2026-10-20 04:09:44,2026-10-20T04:09:44
+C00321,Sage,Yates,  SAGE.YATES321@EXAMPLE.COM ,556 Hazel Rd,Portland,OR,38179, united states ,consumer,2025-02-12 09:11:10,2026-10-20T04:57:59
+C00804,Dana,Wren,dana.wren804@example.com,446 Maple St,Raleigh,NC,70917, united states ,consumer,2025-02-24 07:41:13,2026-10-20 05:28:18
+C01245,Hayden,Wren,  HAYDEN.WREN1245@EXAMPLE.COM ,869 Laurel St,Leeds,ENG,86139,UK,trade,2026-10-20 09:35:14,2026-10-20 09:35:14
+C01258,Quinn,Shaw,  QUINN.SHAW1258@EXAMPLE.COM ,93 Cedar Ave,Raleigh,NC,44144,United States,consumer,2026-10-20T11:41:50,2026-10-20 11:41:50
+C01297,Tatum,Brook,tatum.brook1297@example.com,861 Willow Ct,Halifax,NS,37276,Canada,trade,2026-10-20 16:46:56,2026/10/20 16:46:56
+C00417,Emery,Wren,emery.wren417@example.com,681 Maple St,Denver,CO,62231, united states ,consumer,2025-11-24 09:42:53,2026-10-20 16:55:44
+C01296,Dana,Hart,dana.hart1296@example.com,148 Maple St,Bristol,ENG,70284,United Kingdom,trade,2026-10-20 22:07:02,2026/10/20 22:07:02
+C01303,Quinn,Frost,quinn.frost1303@example.com,589 Elm Way,Raleigh,NC,29750,us,consumer,2026-10-20 23:11:14,2026-10-20 23:11:14
+C00843,Sasha,Yates,sasha.yates843@example.com,605 Harbor Rd,Bristol,ENG,22170,GB,consumer,2026-04-23 14:18:51,2026/10/21 00:09:28
+C00962,Casey,Lane,  CASEY.LANE962@EXAMPLE.COM ,154 Birch Ln,Austin,TX,89775,us,consumer,2025-09-26T02:29:20,2026-10-21 02:00:54
+C01201,Sage,Moss,sage.moss1201@example.com,116 Aspen Pl,Portland,OR,70874,United States,trade,2026-10-21 03:35:58,2026-10-21 03:35:58
+C00222,Noor,Gale,noor.gale222@example.com,311 Cedar Ave,Austin,TX,65611,US,consumer,2026-08-24 02:33:18,2026-10-21 07:33:22
+C01227,Casey,Frost,casey.frost1227@example.com,656 Laurel St,Denver,CO,53100, united states ,consumer,2026-10-21 08:55:20,2026-10-21 08:55:20
+C00504,Morgan,Thorne,  MORGAN.THORNE504@EXAMPLE.COM ,332 Cedar Ave,Austin,TX,35153, united states ,trade,2025/05/20 15:10:53,2026-10-21 11:00:56
+C01226,Sasha,Reed,sasha.reed1226@example.com,248 Aspen Pl,Denver,CO,66685,us,consumer,2026-10-21 11:17:09,2026/10/21 11:17:09
+C00073,Quinn,Stone,quinn.stone73@example.com,690 Juniper Dr,Austin,TX,43514,US,consumer,2025-01-23T00:55:12,2026-10-21T11:49:14
+C00785,Hayden,Lane,hayden.lane785@example.com,514 Birch Ln,Denver,CO,51945, united states ,consumer,2025-01-02 14:52:52,2026-10-21 17:49:49
+C01269,Morgan,Thorne,morgan.thorne1269@example.com,967 Juniper Dr,Denver,CO,62984,United States,consumer,2026-10-22 02:58:24,2026-10-22 02:58:24
+C01326,Rowan,Yates,rowan.yates1326@example.com,295 Hazel Rd,Raleigh,NC,18030, united states ,consumer,2026-10-22 11:34:08,2026-10-22 11:34:08
+C00906,Quinn,Hart,quinn.hart906@example.com,625 Hazel Rd,Austin,TX,75976, united states ,consumer,2026-07-03 10:05:40,2026-10-22 19:24:23
+C01347,Ari,Moss,ari.moss1347@example.com,618 Birch Ln,Calgary,AB,18772,Canada,trade,2026-10-22T19:41:16,2026-10-22T19:41:16
+C01293,Riley,Hart,riley.hart1293@example.com,290 Hazel Rd,Raleigh,NC,60694,United States,trade,2026-10-22 19:54:17,2026-10-22 19:54:17
+C00115,Jordan,Thorne,jordan.thorne115@example.com,872 Elm Way,Portland,OR,86445,us,consumer,2026-08-03 06:48:11,2026-10-23 04:05:15
+C01249,Sage,Pike,sage.pike1249@example.com,276 Hazel Rd,Bristol,ENG,16973,UK,consumer,2026-10-23 08:13:01,2026-10-23 08:13:01
+C01244,Rowan,Stone,rowan.stone1244@example.com,250 Maple St,Denver,CO,90244,USA,consumer,2026/10/24 11:03:15,2026-10-24 11:03:15
+C01208,Sage,Vale,sage.vale1208@example.com,12 Hazel Rd,Denver,CO,73016,us,trade,2026-10-24 11:43:12,2026-10-24 11:43:12
+C00625,Remy,Stone,  REMY.STONE625@EXAMPLE.COM ,997 Aspen Pl,Halifax,NS,75564,CA,consumer,2026/02/25 13:04:44,2026-10-24T12:37:47
+C00341,Emery,Shaw,emery.shaw341@example.com,216 Birch Ln,Bristol,ENG,22730,GB,consumer,2026-04-28 00:06:30,2026-10-24T15:23:27
+C00169,Sasha,Brook,sasha.brook169@example.com,707 Aspen Pl,Austin,TX,33256,United States,trade,2026-04-03T04:06:43,2026-10-24 20:05:39
+C01330,Avery,Frost,avery.frost1330@example.com,67 Maple St,Austin,TX,18229,USA,consumer,2026-10-24T23:27:43,2026-10-24 23:27:43
+C01387,Dana,Thorne,dana.thorne1387@example.com,912 Maple St,Austin,TX,55017,United States,trade,2026/10/25 13:56:37,2026-10-25 13:56:37
+C01363,Morgan,Stone,morgan.stone1363@example.com,397 Juniper Dr,Calgary,AB,12523,canada ,consumer,2026-10-25 18:28:50,2026-10-25 18:28:50
+C00821,Kai,Brook,  KAI.BROOK821@EXAMPLE.COM ,853 Willow Ct,Bristol,ENG,13103,United Kingdom,consumer,2025-09-17 02:32:22,2026-10-25T21:21:30
+C01314,Remy,Hart,remy.hart1314@example.com,374 Birch Ln,Leeds,ENG,35168,GB,trade,2026-10-25 22:10:51,2026-10-25T22:10:51
+C01290,Tatum,Hale,tatum.hale1290@example.com,702 Harbor Rd,Portland,OR,63729,USA,consumer,2026-10-26 03:34:07,2026-10-26 03:34:07
+C01264,Casey,Gale,casey.gale1264@example.com,358 Cedar Ave,Leeds,ENG,87346,GB,consumer,2026-10-26 04:04:59,2026-10-26 04:04:59
+C00346,Ari,Brook,ari.brook346@example.com,303 Aspen Pl,Denver,CO,53340,us,consumer,2025-11-20 01:31:13,2026-10-26 06:50:34
+C01358,Morgan,Yates,morgan.yates1358@example.com,144 Cedar Ave,Halifax,NS,23402,Canada,consumer,2026-10-26 09:05:00,2026-10-26 09:05:00
+C01350,Ari,Wren,ari.wren1350@example.com,303 Maple St,Portland,OR,35551, united states ,consumer,2026-10-26T09:55:27,2026-10-26 09:55:27
+C00664,Sage,Shaw,sage.shaw664@example.com,957 Birch Ln,Raleigh,NC,58600,USA,consumer,2026-02-08 16:25:27,2026-10-26 13:29:51
+C01325,Sage,Wren,sage.wren1325@example.com,397 Willow Ct,Portland,OR,91979, united states ,consumer,2026-10-26 16:43:05,2026-10-26 16:43:05
+C01263,Jules,Vale,  JULES.VALE1263@EXAMPLE.COM ,32 Hazel Rd,Raleigh,NC,15082,United States,consumer,2026-10-27 02:20:15,2026-10-27 02:20:15
+C00971,Sasha,Brook,sasha.brook971@example.com,959 Elm Way,Leeds,ENG,56575,UK,consumer,2025-10-02 09:49:53,2026-10-27T08:39:26
+C01209,Rowan,Rowe,rowan.rowe1209@example.com,465 Hazel Rd,Leeds,ENG,44446,United Kingdom,trade,2026-10-27 11:59:44,2026-10-27 11:59:44
+C01360,Remy,Rowe,  REMY.ROWE1360@EXAMPLE.COM ,658 Juniper Dr,Calgary,AB,30314,CA,consumer,2026-10-27 14:34:47,2026-10-27 14:34:47
+C00884,Avery,Rowe,avery.rowe884@example.com,839 Elm Way,Portland,OR,37342, united states ,consumer,2025-06-20 22:53:25,2026/10/27 15:56:57
+C01289,Avery,Thorne,avery.thorne1289@example.com,617 Laurel St,Halifax,NS,47723,Canada,consumer,2026-10-28 00:46:51,2026/10/28 00:46:51
+C01250,Remy,Shaw,remy.shaw1250@example.com,23 Laurel St,Halifax,NS,68781,Canada,consumer,2026-10-28 03:16:39,2026-10-28T03:16:39
+C00324,Jules,Moss,  JULES.MOSS324@EXAMPLE.COM ,125 Aspen Pl,Portland,OR,70325,United States,trade,2026-08-02 20:15:40,2026-10-28 09:26:27
+C00756,Dana,Yates,dana.yates756@example.com,484 Cedar Ave,Halifax,NS,19697,canada ,consumer,2026-01-11T01:43:03,2026/10/28 15:18:58
+C01231,Hayden,Rowe,hayden.rowe1231@example.com,663 Aspen Pl,Denver,CO,70390,US,consumer,2026/10/28 19:59:42,2026/10/28 19:59:42
+C01327,Avery,Moss,avery.moss1327@example.com,270 Cedar Ave,Austin,TX,81040,USA,consumer,2026/10/28 22:25:45,2026/10/28 22:25:45
+C01228,Kai,Pike,  KAI.PIKE1228@EXAMPLE.COM ,104 Aspen Pl,Halifax,NS,41816,Canada,consumer,2026-10-29T10:29:16,2026-10-29 10:29:16
+C01310,Morgan,Rowe,morgan.rowe1310@example.com,489 Cedar Ave,Calgary,AB,12615,CA,trade,2026-10-29 10:56:37,2026-10-29 10:56:37
+C00887,Emery,Stone,emery.stone887@example.com,849 Maple St,Bristol,ENG,57628,United Kingdom,consumer,2026/01/10 11:33:42,2026-10-29T11:39:12
+C00904,Dana,Lane,dana.lane904@example.com,428 Maple St,Denver,CO,68559,us,trade,2026-01-07 01:26:59,2026-10-29 12:17:52
+C01331,Jordan,Shaw,jordan.shaw1331@example.com,13 Harbor Rd,Raleigh,NC,51733,US,consumer,2026/10/29 13:13:52,2026-10-29 13:13:52
+C00272,Casey,Reed,casey.reed272@example.com,762 Cedar Ave,Austin,TX,29205, united states ,consumer,2025-11-16 03:32:43,2026-10-29T16:07:09
+C01336,Emery,Pike,emery.pike1336@example.com,811 Cedar Ave,Calgary,AB,29796,Canada,consumer,2026-10-29 18:49:18,2026/10/29 18:49:18
+C00438,Remy,Wren,remy.wren438@example.com,556 Birch Ln,Portland,OR,33426,US,consumer,2025-01-18 04:32:58,2026-10-29 19:03:59
+C01285,Riley,Brook,  RILEY.BROOK1285@EXAMPLE.COM ,449 Cedar Ave,Calgary,AB,67936,Canada,trade,2026/10/29 23:33:25,2026-10-29T23:33:25
+C01383,Tatum,Yates,tatum.yates1383@example.com,294 Willow Ct,Leeds,ENG,21588,GB,consumer,2026-10-30 00:46:39,2026-10-30 00:46:39
+C00718,Tatum,Lane,tatum.lane718@example.com,889 Laurel St,Denver,CO,42639,US,consumer,2025-10-03 04:39:43,2026/10/30 03:12:19
+C01313,Morgan,Reed,morgan.reed1313@example.com,300 Harbor Rd,Calgary,AB,56492,Canada,consumer,2026-10-30 06:19:39,2026-10-30 06:19:39
+C01368,Kai,Rowe,kai.rowe1368@example.com,463 Maple St,Denver,CO,68398,US,consumer,2026-10-30 06:58:28,2026-10-30 06:58:28
+C00423,Ari,Shaw,ari.shaw423@example.com,213 Elm Way,Leeds,ENG,41973,United Kingdom,trade,2025-06-27 06:17:26,2026-10-30 10:29:02
+C00645,Morgan,Frost,morgan.frost645@example.com,599 Maple St,Halifax,NS,44002,Canada,consumer,2025-05-20T07:44:31,2026-10-30 10:56:23
+C01270,Remy,Hart,remy.hart1270@example.com,330 Laurel St,Portland,OR,73452,US,trade,2026-10-30 14:18:32,2026-10-30 14:18:32
+C00442,Quinn,Wren,quinn.wren442@example.com,948 Aspen Pl,Portland,OR,54883,US,consumer,2026-08-20T15:16:23,2026-10-30T14:51:53
+C00291,Rowan,Hale,  ROWAN.HALE291@EXAMPLE.COM ,731 Aspen Pl,Bristol,ENG,98247,UK,consumer,2025-08-22 04:02:13,2026-10-30 15:05:55
+C01356,Emery,Hart,emery.hart1356@example.com,406 Cedar Ave,Denver,CO,52809, united states ,trade,2026-10-30 18:17:32,2026/10/30 18:17:32
+C01254,Ari,Hart,ari.hart1254@example.com,602 Harbor Rd,Calgary,AB,19307,canada ,consumer,2026-10-30 19:11:15,2026-10-30 19:11:15
+C01373,Quinn,Yates,quinn.yates1373@example.com,815 Elm Way,Calgary,AB,20180,Canada,trade,2026/10/30 22:07:24,2026/10/30 22:07:24
+C00374,Ari,Reed,ari.reed374@example.com,104 Maple St,Austin,TX,79916,US,consumer,2025-05-16 00:47:43,2026-10-30T23:48:51
+C00983,Emery,Rowe,emery.rowe983@example.com,115 Cedar Ave,Calgary,AB,73908,CA,consumer,2025-04-08 23:06:50,2026-10-31 00:33:55
+C01341,Remy,Hart,remy.hart1341@example.com,347 Birch Ln,Austin,TX,99660, united states ,consumer,2026-10-31 00:34:53,2026-10-31 00:34:53
+C01207,Jordan,Rowe,jordan.rowe1207@example.com,187 Maple St,Austin,TX,28737,United States,consumer,2026-10-31 19:23:53,2026-10-31 19:23:53
+C00292,Tatum,Vale,  TATUM.VALE292@EXAMPLE.COM ,227 Elm Way,Leeds,ENG,12368,GB,consumer,2026-07-18 06:27:31,2026-10-31 22:21:54
+C01391,Emery,Brook,emery.brook1391@example.com,705 Harbor Rd,Raleigh,NC,39597,us,consumer,2026-11-01 02:12:03,2026-11-01T02:12:03
+C01211,Casey,Hale,casey.hale1211@example.com,801 Willow Ct,Portland,OR,65904,US,consumer,2026-11-01 04:19:30,2026/11/01 04:19:30
+C00288,Kai,Hale,kai.hale288@example.com,234 Aspen Pl,Raleigh,NC,57474,United States,consumer,2025/04/27 10:53:04,2026-11-01 05:36:24
+C01113,Noor,Moss,noor.moss1113@example.com,810 Juniper Dr,Raleigh,NC,52688,United States,consumer,2025-02-28T08:47:35,2026-11-01 06:57:18
+C01315,Sasha,Hart,  SASHA.HART1315@EXAMPLE.COM ,928 Cedar Ave,Denver,CO,16817,United States,trade,2026-11-01 12:36:42,2026-11-01 12:36:42
+C00709,Ari,Thorne,  ARI.THORNE709@EXAMPLE.COM ,845 Cedar Ave,Raleigh,NC,29715,United States,trade,2025-09-12 10:32:30,2026-11-01 13:14:45
+C00975,Avery,Thorne,avery.thorne975@example.com,66 Hazel Rd,Austin,TX,47726,US,consumer,2025-09-29 15:17:05,2026-11-01 13:23:36
+C00723,Kai,Hale,kai.hale723@example.com,652 Maple St,Calgary,AB,88089,CA,trade,2026-03-08 14:31:38,2026/11/01 13:26:55
+C01004,Kai,Stone,kai.stone1004@example.com,670 Elm Way,Calgary,AB,85292,CA,consumer,2026-02-20 05:34:18,2026-11-01 18:04:41
+C01288,Noor,Moss,noor.moss1288@example.com,643 Elm Way,Austin,TX,54025,United States,consumer,2026-11-01 22:38:23,2026/11/01 22:38:23
+C01265,Casey,Yates,casey.yates1265@example.com,628 Willow Ct,Austin,TX,69594,US,consumer,2026-11-01 23:11:38,2026-11-01 23:11:38
+C01068,Dana,Wren,dana.wren1068@example.com,470 Aspen Pl,Portland,OR,42077,US,consumer,2025/08/23 12:39:10,2026-11-02 02:00:56
+C00886,Remy,Reed,remy.reed886@example.com,187 Hazel Rd,Halifax,NS,54539,canada ,consumer,2025/09/09 22:24:07,2026/11/02 02:57:23
+C01043,Noor,Rowe,noor.rowe1043@example.com,694 Birch Ln,Leeds,ENG,43470,UK,consumer,2025-04-11 14:22:11,2026-11-02 08:58:27
+C01218,Ari,Stone,ari.stone1218@example.com,77 Birch Ln,Portland,OR,82844,US,consumer,2026-11-02 10:24:59,2026-11-02 10:24:59
+C01277,Emery,Lane,emery.lane1277@example.com,614 Elm Way,Leeds,ENG,91495,GB,consumer,2026-11-02 10:53:49,2026-11-02T10:53:49
+C00916,Sasha,Frost,  SASHA.FROST916@EXAMPLE.COM ,672 Cedar Ave,Raleigh,NC,99568,us,trade,2025/11/30 13:35:44,2026-11-02 11:24:15
+C00937,Riley,Gale,riley.gale937@example.com,115 Cedar Ave,Denver,CO,65583,us,consumer,2025-03-17 14:10:05,2026-11-02 13:45:16
+C01381,Kai,Gale,kai.gale1381@example.com,822 Birch Ln,Leeds,ENG,13199,GB,trade,2026-11-02 14:03:15,2026-11-02 14:03:15
+C01311,Dana,Thorne,dana.thorne1311@example.com,916 Maple St,Calgary,AB,74456,Canada,consumer,2026/11/02 14:39:32,2026-11-02 14:39:32
+C00209,Quinn,Yates,quinn.yates209@example.com,695 Laurel St,Denver,CO,75937,US,consumer,2025-07-23 15:29:16,2026-11-03 03:55:08
+C00770,Dana,Hart,dana.hart770@example.com,551 Willow Ct,Calgary,AB,67425,Canada,consumer,2026-05-16T02:46:51,2026-11-03 07:31:48
+C00721,Morgan,Moss,  MORGAN.MOSS721@EXAMPLE.COM ,602 Laurel St,Leeds,ENG,51195,United Kingdom,consumer,2025-09-01 07:46:07,2026-11-03 11:04:32
+C01333,Remy,Hale,remy.hale1333@example.com,602 Cedar Ave,Austin,TX,15596,US,consumer,2026-11-03 12:54:56,2026-11-03 12:54:56
+C01279,Kai,Wren,kai.wren1279@example.com,615 Maple St,Denver,CO,92121,United States,trade,2026-11-03 14:50:52,2026-11-03 14:50:52
+C00788,Jules,Thorne,jules.thorne788@example.com,156 Aspen Pl,Raleigh,NC,75401,us,consumer,2026-04-30 08:33:01,2026-11-03 16:05:31
+C01302,Quinn,Rowe,quinn.rowe1302@example.com,966 Aspen Pl,Austin,TX,13124, united states ,trade,2026-11-03 16:31:59,2026-11-03 16:31:59
+C01392,Morgan,Wren,  MORGAN.WREN1392@EXAMPLE.COM ,508 Cedar Ave,Halifax,NS,19464,CA,consumer,2026-11-03 17:39:38,2026-11-03 17:39:38
+C01318,Noor,Rowe,noor.rowe1318@example.com,390 Juniper Dr,Raleigh,NC,14716, united states ,consumer,2026-11-03 18:04:10,2026/11/03 18:04:10
+C01079,Emery,Vale,emery.vale1079@example.com,336 Willow Ct,Leeds,ENG,40160,UK,trade,2025-06-29 09:35:01,2026-11-03 21:06:34
+C01273,Dana,Lane,dana.lane1273@example.com,521 Willow Ct,Austin,TX,99277,USA,trade,2026/11/03 22:36:26,2026/11/03 22:36:26
+C01256,Remy,Reed,remy.reed1256@example.com,97 Juniper Dr,Halifax,NS,85235,Canada,consumer,2026-11-04 00:38:27,2026-11-04 00:38:27
+C00075,Remy,Brook,remy.brook75@example.com,194 Cedar Ave,Leeds,ENG,37019,United Kingdom,trade,2025-05-03 18:49:59,2026-11-04 11:23:00
+C01205,Casey,Brook,casey.brook1205@example.com,190 Birch Ln,Denver,CO,53073,US,consumer,2026-11-04T11:44:47,2026-11-04 11:44:47
+C01281,Remy,Moss,remy.moss1281@example.com,172 Birch Ln,Bristol,ENG,99247,UK,consumer,2026-11-04 17:03:45,2026-11-04 17:03:45
+C01204,Sasha,Stone,sasha.stone1204@example.com,676 Harbor Rd,Austin,TX,22424, united states ,consumer,2026-11-04T19:40:40,2026-11-04T19:40:40
+C01251,Dana,Yates,  DANA.YATES1251@EXAMPLE.COM ,699 Willow Ct,Halifax,NS,18573,CA,consumer,2026-11-04 21:32:34,2026-11-04 21:32:34
+C01357,Jordan,Gale,jordan.gale1357@example.com,905 Laurel St,Leeds,ENG,17321,GB,consumer,2026-11-05 02:05:45,2026-11-05 02:05:45
+C01322,Riley,Stone,riley.stone1322@example.com,885 Harbor Rd,Portland,OR,11264, united states ,consumer,2026-11-05T02:28:51,2026/11/05 02:28:51
+C00478,Riley,Reed,riley.reed478@example.com,766 Elm Way,Bristol,ENG,34135,GB,trade,2025-09-07 02:59:47,2026-11-05T02:43:33
+C01221,Riley,Brook,riley.brook1221@example.com,915 Juniper Dr,Leeds,ENG,26183,GB,consumer,2026/11/05 05:49:36,2026-11-05T05:49:36
+C01184,Hayden,Stone,hayden.stone1184@example.com,315 Cedar Ave,Denver,CO,84401,USA,consumer,2025-10-01 05:49:26,2026-11-05 06:12:31
+C00295,Riley,Yates,riley.yates295@example.com,489 Hazel Rd,Bristol,ENG,32335,GB,consumer,2025-08-20 17:45:15,2026-11-05 09:33:30
+C01317,Jules,Moss,jules.moss1317@example.com,134 Hazel Rd,Leeds,ENG,11399,United Kingdom,consumer,2026-11-05 15:55:08,2026-11-05 15:55:08
+C01121,Emery,Shaw,emery.shaw1121@example.com,911 Hazel Rd,Portland,OR,99966,US,consumer,2026-04-07 09:52:44,2026-11-05T16:24:52
+C01304,Sage,Stone,sage.stone1304@example.com,626 Hazel Rd,Denver,CO,79545,United States,trade,2026-11-05 16:42:25,2026/11/05 16:42:25
+C01329,Noor,Shaw,noor.shaw1329@example.com,437 Birch Ln,Austin,TX,55188,USA,consumer,2026-11-05T16:51:12,2026-11-05 16:51:12
+C00749,Casey,Vale,casey.vale749@example.com,299 Willow Ct,Denver,CO,69178,us,consumer,2025-01-16 05:53:17,2026-11-05 21:16:42
+C01185,Hayden,Lane,hayden.lane1185@example.com,436 Willow Ct,Denver,CO,98473,United States,consumer,2025-06-26 09:56:00,2026-11-05 21:31:22
+C01375,Quinn,Reed,quinn.reed1375@example.com,221 Elm Way,Denver,CO,65465,United States,consumer,2026-11-06 00:18:49,2026-11-06 00:18:49
+C01316,Noor,Frost,noor.frost1316@example.com,346 Maple St,Raleigh,NC,45761,US,trade,2026-11-06 09:48:38,2026-11-06 09:48:38
+C00722,Morgan,Yates,morgan.yates722@example.com,455 Elm Way,Portland,OR,59861,US,consumer,2025-07-24 10:42:32,2026-11-06 11:04:43
+C00698,Ari,Hale,ari.hale698@example.com,388 Hazel Rd,Austin,TX,26186,US,trade,2025-04-23 01:32:06,2026-11-06T11:28:33
+C01238,Rowan,Frost,  ROWAN.FROST1238@EXAMPLE.COM ,346 Aspen Pl,Calgary,AB,57377,canada ,trade,2026/11/06 15:22:18,2026-11-06 15:22:18
+C01225,Kai,Reed,kai.reed1225@example.com,600 Cedar Ave,Bristol,ENG,73871,GB,trade,2026-11-06 19:40:09,2026-11-06 19:40:09
+C01230,Emery,Lane,emery.lane1230@example.com,590 Harbor Rd,Halifax,NS,25397,canada ,consumer,2026-11-07 02:09:36,2026-11-07T02:09:36
+C01219,Riley,Lane,riley.lane1219@example.com,148 Aspen Pl,Austin,TX,31004,United States,trade,2026/11/07 02:48:55,2026-11-07 02:48:55
+C01385,Dana,Shaw,dana.shaw1385@example.com,382 Aspen Pl,Raleigh,NC,55539, united states ,consumer,2026/11/07 05:59:05,2026-11-07 05:59:05
+C01210,Kai,Hale,kai.hale1210@example.com,262 Willow Ct,Austin,TX,73878,US,consumer,2026-11-07T11:27:15,2026-11-07T11:27:15
+C01352,Noor,Hart,noor.hart1352@example.com,81 Willow Ct,Raleigh,NC,70940,United States,consumer,2026-11-07T15:52:08,2026-11-07 15:52:08
+C00837,Dana,Lane,  DANA.LANE837@EXAMPLE.COM ,17 Birch Ln,Bristol,ENG,94850,GB,consumer,2025-06-20T01:25:52,2026/11/07 21:02:04
+C01235,Kai,Vale,kai.vale1235@example.com,759 Juniper Dr,Denver,CO,55683, united states ,consumer,2026-11-07 21:53:38,2026-11-07 21:53:38
+C00371,Dana,Hart,dana.hart371@example.com,256 Birch Ln,Raleigh,NC,89522,US,consumer,2025/12/13 14:09:07,2026-11-07 21:54:45
+C00339,Noor,Wren,noor.wren339@example.com,880 Juniper Dr,Halifax,NS,74858,CA,consumer,2026-04-24 13:06:03,2026-11-08 02:49:48
+C00431,Hayden,Gale,  HAYDEN.GALE431@EXAMPLE.COM ,180 Harbor Rd,Austin,TX,80121, united states ,consumer,2025-12-10 04:52:23,2026-11-08 12:14:48
+C00201,Riley,Brook,riley.brook201@example.com,873 Cedar Ave,Austin,TX,89970, united states ,trade,2025-09-01 09:17:41,2026-11-08 12:18:21
+C01344,Sage,Hale,sage.hale1344@example.com,569 Willow Ct,Bristol,ENG,85657,GB,trade,2026-11-08T12:51:54,2026-11-08 12:51:54
+C01078,Emery,Wren,emery.wren1078@example.com,695 Birch Ln,Austin,TX,45740,US,trade,2025-04-11 02:19:10,2026-11-08 17:58:11
+C00561,Remy,Moss,remy.moss561@example.com,439 Harbor Rd,Raleigh,NC,23582,USA,consumer,2026-08-28 16:47:51,2026-11-08 19:44:16
+C00536,Tatum,Reed,tatum.reed536@example.com,189 Birch Ln,Portland,OR,95576, united states ,consumer,2025-04-20 22:48:37,2026-11-08 22:47:27
+C01340,Ari,Yates,ari.yates1340@example.com,241 Laurel St,Austin,TX,74779,USA,consumer,2026-11-09T00:17:15,2026-11-09 00:17:15
+C01369,Sasha,Rowe,  SASHA.ROWE1369@EXAMPLE.COM ,116 Maple St,Leeds,ENG,60784,GB,consumer,2026-11-09 01:28:07,2026-11-09 01:28:07
+C00673,Quinn,Rowe,quinn.rowe673@example.com,677 Hazel Rd,Halifax,NS,20303,canada ,consumer,2025/03/16 19:47:20,2026/11/09 03:54:50
+C01248,Sage,Stone,sage.stone1248@example.com,549 Willow Ct,Bristol,ENG,23737,United Kingdom,consumer,2026-11-09T04:31:06,2026-11-09 04:31:06
+C01267,Remy,Wren,remy.wren1267@example.com,367 Maple St,Portland,OR,72970,us,trade,2026-11-09 08:46:31,2026-11-09 08:46:31
+C01058,Remy,Wren,remy.wren1058@example.com,883 Juniper Dr,Raleigh,NC,19222,USA,trade,2026-02-28T09:03:01,2026-11-09 11:51:23
+C00590,Jules,Hart,jules.hart590@example.com,662 Cedar Ave,Denver,CO,69885,us,consumer,2025-11-11 23:12:51,2026-11-09 17:32:40
+C01200,Kai,Moss,kai.moss1200@example.com,652 Maple St,Austin,TX,91117,United States,consumer,2025-01-30 23:40:18,2026-11-09 21:03:13
+C01223,Sasha,Gale,  SASHA.GALE1223@EXAMPLE.COM ,238 Aspen Pl,Calgary,AB,49167,CA,consumer,2026/11/09 21:58:46,2026-11-09 21:58:46
+C00095,Noor,Gale,noor.gale95@example.com,406 Aspen Pl,Bristol,ENG,16295,UK,consumer,2026-03-12 08:14:45,2026-11-09T22:11:03
+C01278,Hayden,Gale,hayden.gale1278@example.com,420 Maple St,Denver,CO,64511,United States,consumer,2026-11-09 23:30:39,2026-11-09 23:30:39
+C01371,Sage,Frost,sage.frost1371@example.com,318 Maple St,Portland,OR,38367,US,consumer,2026-11-10T06:32:20,2026-11-10 06:32:20
+C00225,Sage,Shaw,  SAGE.SHAW225@EXAMPLE.COM ,905 Laurel St,Denver,CO,25857,USA,trade,2025-03-14 06:08:32,2026-11-10 12:53:21
+C00682,Riley,Gale,riley.gale682@example.com,781 Juniper Dr,Portland,OR,17249,US,consumer,2025-09-11 07:15:30,2026/11/10 12:58:06
+C01382,Rowan,Brook,rowan.brook1382@example.com,666 Maple St,Portland,OR,83821,USA,trade,2026-11-10 13:18:10,2026-11-10 13:18:10
+C01306,Ari,Pike,ari.pike1306@example.com,981 Elm Way,Leeds,ENG,50312,UK,consumer,2026-11-10 19:27:41,2026-11-10 19:27:41
+C00727,Noor,Vale,noor.vale727@example.com,311 Juniper Dr,Portland,OR,43901,us,consumer,2026-03-30 06:06:42,2026-11-11 01:23:46
+C01233,Ari,Reed,ari.reed1233@example.com,822 Maple St,Calgary,AB,69850,CA,consumer,2026-11-11 05:39:27,2026-11-11 05:39:27
+C01216,Casey,Vale,casey.vale1216@example.com,554 Hazel Rd,Austin,TX,65576,United States,consumer,2026-11-11 15:59:10,2026-11-11 15:59:10
+C01247,Sage,Hale,sage.hale1247@example.com,982 Cedar Ave,Leeds,ENG,52160,GB,consumer,2026-11-11 17:54:29,2026-11-11T17:54:29
+C01397,Jordan,Yates,jordan.yates1397@example.com,32 Birch Ln,Calgary,AB,72075,canada ,consumer,2026-11-11 19:20:29,2026-11-11 19:20:29
+C00375,Emery,Pike,  EMERY.PIKE375@EXAMPLE.COM ,477 Aspen Pl,Denver,CO,29949,USA,consumer,2025-11-12T05:26:49,2026/11/11 21:10:43
+C01015,Avery,Reed,  AVERY.REED1015@EXAMPLE.COM ,235 Harbor Rd,Denver,CO,95253,United States,consumer,2026-08-14 01:18:28,2026-11-12 04:38:24
+C01335,Emery,Shaw,emery.shaw1335@example.com,808 Willow Ct,Austin,TX,59998,USA,consumer,2026-11-12 05:54:55,2026/11/12 05:54:55
+C01243,Kai,Hart,kai.hart1243@example.com,854 Elm Way,Austin,TX,42158,USA,trade,2026-11-12 11:36:26,2026-11-12T11:36:26
+C01386,Remy,Shaw,remy.shaw1386@example.com,89 Hazel Rd,Raleigh,NC,43187,United States,consumer,2026-11-12T22:50:04,2026-11-12T22:50:04
+C01271,Remy,Gale,remy.gale1271@example.com,193 Harbor Rd,Portland,OR,50254,US,consumer,2026-11-13 07:21:47,2026-11-13 07:21:47
+C01217,Jordan,Rowe,jordan.rowe1217@example.com,923 Laurel St,Raleigh,NC,65215,USA,consumer,2026-11-13 09:17:16,2026/11/13 09:17:16
+C01365,Remy,Hart,remy.hart1365@example.com,596 Willow Ct,Portland,OR,76735,us,consumer,2026-11-13T14:55:13,2026-11-13 14:55:13
+C01202,Tatum,Thorne,tatum.thorne1202@example.com,319 Aspen Pl,Leeds,ENG,71536,UK,consumer,2026-11-13 16:03:01,2026-11-13 16:03:01
+C01246,Emery,Frost,emery.frost1246@example.com,442 Willow Ct,Calgary,AB,57777,Canada,consumer,2026-11-13T16:38:15,2026-11-13 16:38:15
+C00833,Ari,Gale,ari.gale833@example.com,436 Hazel Rd,Calgary,AB,61582,Canada,trade,2025/02/02 18:31:07,2026/11/13 16:53:43
+C01275,Remy,Wren,  REMY.WREN1275@EXAMPLE.COM ,945 Juniper Dr,Halifax,NS,37004,Canada,consumer,2026-11-13 16:56:58,2026-11-13 16:56:58
+C00626,Remy,Pike,remy.pike626@example.com,582 Birch Ln,Bristol,ENG,87912,GB,trade,2025-05-27 20:20:46,2026/11/13 18:27:09
+C01239,Quinn,Hale,quinn.hale1239@example.com,195 Hazel Rd,Portland,OR,50701,United States,consumer,2026-11-14T02:51:50,2026-11-14T02:51:50
+C00314,Jordan,Gale,jordan.gale314@example.com,911 Maple St,Bristol,ENG,62620,GB,consumer,2026-08-12T21:56:49,2026-11-14 03:00:22
+C01308,Tatum,Vale,  TATUM.VALE1308@EXAMPLE.COM ,426 Harbor Rd,Austin,TX,79770, united states ,consumer,2026-11-14T04:29:47,2026-11-14T04:29:47
+C01149,Emery,Stone,emery.stone1149@example.com,941 Laurel St,Austin,TX,84588, united states ,trade,2025-02-12 05:05:14,2026-11-14T12:17:21
+C00560,Riley,Stone,riley.stone560@example.com,79 Willow Ct,Portland,OR,58863, united states ,consumer,2026-04-19 20:32:25,2026-11-14 13:11:42
+C01320,Tatum,Wren,  TATUM.WREN1320@EXAMPLE.COM ,274 Harbor Rd,Calgary,AB,68965,CA,trade,2026-11-14 14:27:06,2026-11-14 14:27:06
+C00836,Avery,Reed,avery.reed836@example.com,701 Hazel Rd,Austin,TX,68150,US,consumer,2026-03-31 21:59:08,2026-11-14T14:59:49
+C01294,Sage,Yates,sage.yates1294@example.com,652 Aspen Pl,Bristol,ENG,72800,UK,consumer,2026-11-14 15:12:34,2026-11-14 15:12:34
+C00486,Casey,Hale,casey.hale486@example.com,8 Maple St,Portland,OR,99394,us,trade,2025-12-22 17:28:57,2026-11-14 22:01:57
+C01139,Jordan,Wren,jordan.wren1139@example.com,846 Aspen Pl,Denver,CO,30574,us,consumer,2025-01-04 22:53:20,2026-11-15 01:59:52
+C00017,Quinn,Stone,quinn.stone17@example.com,160 Hazel Rd,Halifax,NS,86668,canada ,trade,2025/10/03 02:09:16,2026-11-15 10:04:28
+C00505,Tatum,Stone,tatum.stone505@example.com,975 Willow Ct,Halifax,NS,12977,CA,trade,2025-05-19 22:32:18,2026/11/15 20:38:17
+C00704,Quinn,Thorne,quinn.thorne704@example.com,331 Cedar Ave,Leeds,ENG,48401,UK,consumer,2025-03-04 05:04:14,2026/11/15 21:13:59
+C01197,Ari,Frost,ari.frost1197@example.com,521 Harbor Rd,Calgary,AB,69893,Canada,consumer,2025-11-29 02:05:40,2026-11-16 10:46:18
+C00508,Emery,Lane,emery.lane508@example.com,453 Harbor Rd,Portland,OR,72394,USA,consumer,2025/04/23 07:40:36,2026-11-16 11:31:03
+C00219,Jordan,Shaw,  JORDAN.SHAW219@EXAMPLE.COM ,86 Elm Way,Bristol,ENG,79414,GB,consumer,2025-07-30 16:36:53,2026/11/17 06:43:00
+C00335,Tatum,Wren,tatum.wren335@example.com,768 Willow Ct,Calgary,AB,64411,CA,consumer,2025-09-26 04:44:19,2026-11-17 12:42:18
+C01051,Dana,Pike,  DANA.PIKE1051@EXAMPLE.COM ,915 Birch Ln,Raleigh,NC,55270,us,consumer,2026-01-03 14:13:24,2026-11-17 22:49:21
+C00822,Sage,Moss,sage.moss822@example.com,184 Harbor Rd,Austin,TX,66625,us,trade,2025-04-07 22:55:56,2026-11-18 04:16:10
+C01020,Noor,Pike,noor.pike1020@example.com,877 Birch Ln,Raleigh,NC,24003, united states ,consumer,2025/02/03 16:02:36,2026/11/18 20:56:35
+C00332,Remy,Vale,remy.vale332@example.com,527 Birch Ln,Bristol,ENG,94578,UK,consumer,2026-04-12 10:59:21,2026-11-19 07:04:41
+C01071,Quinn,Shaw,  QUINN.SHAW1071@EXAMPLE.COM ,346 Birch Ln,Portland,OR,65381,United States,trade,2025-08-09 00:07:55,2026-11-19T19:31:11
+C00958,Sage,Moss,  SAGE.MOSS958@EXAMPLE.COM ,388 Aspen Pl,Bristol,ENG,94984,GB,consumer,2026/03/02 22:20:06,2026-11-20T20:27:52
+C00439,Casey,Gale,casey.gale439@example.com,935 Laurel St,Portland,OR,58952,us,consumer,2025/06/30 19:54:08,2026-11-21 08:15:18
+C00968,Noor,Yates,noor.yates968@example.com,106 Birch Ln,Raleigh,NC,89891,USA,consumer,2026-01-08 13:26:05,2026/11/21 12:55:13
+C00355,Emery,Shaw,emery.shaw355@example.com,892 Harbor Rd,Raleigh,NC,29711,US,consumer,2025-01-05 13:57:50,2026-11-21 15:58:40
+C00987,Hayden,Wren,hayden.wren987@example.com,199 Harbor Rd,Austin,TX,40382, united states ,trade,2025-05-21 17:35:37,2026/11/22 08:00:21
+C00907,Riley,Wren,riley.wren907@example.com,290 Hazel Rd,Raleigh,NC,53745,us,trade,2026-06-22 08:46:21,2026/11/22 08:31:00
+C00543,Jules,Vale,jules.vale543@example.com,711 Maple St,Austin,TX,59051,United States,consumer,2026-01-30 12:52:05,2026-11-22 09:19:41
+C00830,Dana,Gale,dana.gale830@example.com,571 Laurel St,Bristol,ENG,48196,United Kingdom,consumer,2025-09-24 08:07:30,2026-11-23 02:38:08
+C00390,Hayden,Frost,hayden.frost390@example.com,361 Elm Way,Raleigh,NC,64811, united states ,consumer,2025-08-03 00:49:14,2026-11-23T10:45:24
+C00628,Sasha,Thorne,  SASHA.THORNE628@EXAMPLE.COM ,994 Maple St,Halifax,NS,68541,CA,trade,2025/05/14 09:24:43,2026-11-23 18:14:46
+C01175,Tatum,Hale,  TATUM.HALE1175@EXAMPLE.COM ,352 Willow Ct,Portland,OR,51896,USA,consumer,2025-10-31T06:04:32,2026-11-24 04:26:07
+C00151,Jordan,Reed,  JORDAN.REED151@EXAMPLE.COM ,817 Elm Way,Leeds,ENG,90944,GB,trade,2026/04/16 01:09:46,2026-11-24 05:23:35
+C00641,Hayden,Shaw,  HAYDEN.SHAW641@EXAMPLE.COM ,251 Birch Ln,Austin,TX,33944,United States,consumer,2026/01/04 15:25:47,2026-11-25 01:30:42
+C00308,Avery,Gale,  AVERY.GALE308@EXAMPLE.COM ,861 Laurel St,Halifax,NS,39933,canada ,trade,2026-04-29 17:47:31,2026-11-25 07:49:00
+C00210,Jordan,Rowe,jordan.rowe210@example.com,183 Cedar Ave,Denver,CO,62575,us,consumer,2026/05/13 12:28:49,2026-11-25T10:55:56
+C00976,Quinn,Rowe,quinn.rowe976@example.com,311 Hazel Rd,Bristol,ENG,77376,United Kingdom,consumer,2025-06-03T10:29:42,2026-11-25T11:16:55
+C00068,Tatum,Stone,tatum.stone68@example.com,221 Juniper Dr,Bristol,ENG,46016,UK,consumer,2026-02-13 07:40:38,2026-11-25 16:58:11
+C00801,Sasha,Wren,sasha.wren801@example.com,625 Elm Way,Bristol,ENG,19579,United Kingdom,consumer,2026-02-22 12:23:25,2026-11-25 18:20:33
+C00594,Sage,Moss,sage.moss594@example.com,7 Hazel Rd,Denver,CO,61111,US,consumer,2025-04-04 19:55:14,2026-11-25 20:14:10
+C00781,Morgan,Yates,morgan.yates781@example.com,882 Harbor Rd,Raleigh,NC,68017,USA,trade,2025-04-02 16:45:48,2026-11-26 12:29:26
+C00911,Hayden,Vale,hayden.vale911@example.com,476 Harbor Rd,Calgary,AB,80376,CA,consumer,2026-01-13 20:28:53,2026-11-26 21:43:38
+C00488,Dana,Pike,dana.pike488@example.com,61 Harbor Rd,Raleigh,NC,17355,United States,consumer,2025-02-18 03:56:40,2026-11-26 22:44:43
+C01046,Sage,Wren,  SAGE.WREN1046@EXAMPLE.COM ,588 Elm Way,Denver,CO,83641,United States,consumer,2026-07-21 00:20:14,2026-11-27 07:21:10
+C00461,Rowan,Reed,rowan.reed461@example.com,975 Maple St,Raleigh,NC,96431,US,consumer,2025-05-31T00:00:26,2026-11-27 14:39:03
+C00269,Hayden,Moss,  HAYDEN.MOSS269@EXAMPLE.COM ,799 Birch Ln,Raleigh,NC,39979, united states ,trade,2025-07-20 07:21:00,2026-11-27 19:59:08
+C00777,Sasha,Brook,sasha.brook777@example.com,555 Juniper Dr,Calgary,AB,72338,CA,consumer,2026-08-28 17:12:53,2026-11-27 19:59:17
+C01157,Sage,Vale,sage.vale1157@example.com,308 Hazel Rd,Bristol,ENG,11258,United Kingdom,consumer,2026-06-03 11:45:51,2026-11-28 03:07:31
+C00748,Tatum,Wren,tatum.wren748@example.com,328 Willow Ct,Denver,CO,92611,US,consumer,2026-01-04 03:47:49,2026-11-28 05:21:01
+C00525,Morgan,Thorne,morgan.thorne525@example.com,566 Laurel St,Raleigh,NC,35301,US,consumer,2026-02-09 17:30:32,2026-11-28 10:13:47
+C00997,Ari,Gale,ari.gale997@example.com,505 Cedar Ave,Bristol,ENG,53075,GB,trade,2025-04-10 06:57:36,2026-11-28 10:15:24
+C00340,Tatum,Brook,  TATUM.BROOK340@EXAMPLE.COM ,799 Cedar Ave,Leeds,ENG,80788,United Kingdom,trade,2025/02/06 11:46:06,2026-11-28 11:34:43
+C00391,Emery,Wren,emery.wren391@example.com,144 Harbor Rd,Leeds,ENG,94179,United Kingdom,trade,2026-03-08 00:17:50,2026-11-28 15:31:45
+C00877,Avery,Frost,avery.frost877@example.com,450 Aspen Pl,Halifax,NS,17836,Canada,consumer,2026-07-09 21:36:36,2026/11/28 23:21:31
+C00695,Kai,Vale,kai.vale695@example.com,880 Juniper Dr,Denver,CO,43725,United States,consumer,2025-03-07T04:33:36,2026-11-29 00:27:35
+C00674,Sasha,Yates,sasha.yates674@example.com,603 Juniper Dr,Calgary,AB,93200,Canada,trade,2026-01-28 02:03:22,2026/11/29 04:48:34
+C00989,Hayden,Hart,hayden.hart989@example.com,171 Hazel Rd,Leeds,ENG,91984,United Kingdom,consumer,2025/11/13 08:34:11,2026-11-29 05:57:58
+C00164,Rowan,Vale,rowan.vale164@example.com,966 Elm Way,Bristol,ENG,67469,GB,consumer,2025-08-15T06:48:26,2025-08-15T06:48:26
+C01126,Remy,Gale,remy.gale1126@example.com,728 Cedar Ave,Austin,TX,15087,US,consumer,2025-05-26 12:21:10,2026/07/15 13:34:22
+C00607,Remy,Lane,remy.lane607@example.com,222 Hazel Rd,Austin,TX,69636,United States,trade,2025-05-19 07:17:35,2025-05-19 07:17:35
+C00080,Remy,Thorne,remy.thorne80@example.com,510 Maple St,Calgary,AB,21802,Canada,trade,2025-11-02 10:33:56,2025-11-02T10:33:56
+C00930,Noor,Lane,noor.lane930@example.com,434 Willow Ct,Calgary,AB,57844,CA,consumer,2026-06-12 15:06:36,2026-06-12T15:06:36
+C00569,Dana,Lane,dana.lane569@example.com,54 Cedar Ave,Halifax,NS,70819,CA,consumer,2025-11-06T17:08:30,2025-11-06 17:08:30
+C00521,Hayden,Lane,hayden.lane521@example.com,574 Elm Way,Bristol,ENG,11480,GB,consumer,2026-05-13 13:59:27,2026/05/13 13:59:27
+C00325,Casey,Rowe,casey.rowe325@example.com,571 Laurel St,Halifax,NS,10022,canada ,trade,2025/03/12 14:24:56,2025-03-12 14:24:56
+C00649,Quinn,Lane,  QUINN.LANE649@EXAMPLE.COM ,430 Willow Ct,Denver,CO,16385,USA,consumer,2025-08-14 03:18:40,2025-08-14 03:18:40
+C00186,Jordan,Thorne,jordan.thorne186@example.com,105 Elm Way,Bristol,ENG,49021,UK,consumer,2025-01-26 00:49:05,2025-01-26 00:49:05
+C00233,Sage,Reed,sage.reed233@example.com,824 Cedar Ave,Halifax,NS,25919,Canada,trade,2025-01-10 06:53:35,2025-01-10T06:53:35
+C00272,Casey,Reed,casey.reed272@example.com,889 Laurel St,Denver,CO,55071,United States,consumer,2025-11-16 03:32:43,2025-11-16 03:32:43
+C00148,Tatum,Lane,tatum.lane148@example.com,17 Elm Way,Bristol,ENG,86943,UK,consumer,2025-04-22 23:55:31,2025-04-22 23:55:31
+C00182,Jordan,Pike,jordan.pike182@example.com,140 Elm Way,Bristol,ENG,60324,United Kingdom,consumer,2026-03-13 04:38:55,2026-03-13 04:38:55
+C00681,Hayden,Pike,hayden.pike681@example.com,161 Laurel St,Leeds,ENG,61842,United Kingdom,consumer,2025-08-31 09:57:24,2026-08-01 22:58:01
+C00313,Kai,Brook,kai.brook313@example.com,271 Aspen Pl,Calgary,AB,16564,Canada,trade,2025-03-19 12:34:22,2025-03-19 12:34:22
+C00438,Remy,Wren,remy.wren438@example.com,156 Maple St,Portland,OR,80119,USA,consumer,2025-01-18T04:32:58,2025/01/18 04:32:58
+C01062,Jules,Shaw,jules.shaw1062@example.com,189 Maple St,Denver,CO,22116,United States,consumer,2025-11-29 20:27:29,2025-11-29 20:27:29
+C01068,Dana,Wren,dana.wren1068@example.com,380 Willow Ct,Portland,OR,12122,us,consumer,2025-08-23 12:39:10,2025-08-23 12:39:10
+C00338,Jordan,Wren,jordan.wren338@example.com,294 Birch Ln,Austin,TX,29192, united states ,consumer,2025-02-18 04:22:32,2025-02-18 04:22:32
+C01126,Remy,Gale,remy.gale1126@example.com,323 Harbor Rd,Austin,TX,31842,USA,consumer,2025/05/26 12:21:10,2025-05-26 12:21:10
+C00953,Jordan,Brook,jordan.brook953@example.com,146 Birch Ln,Halifax,NS,38208,CA,consumer,2025-04-15 05:49:06,2025-04-15 05:49:06
+C01194,Noor,Moss,  NOOR.MOSS1194@EXAMPLE.COM ,876 Hazel Rd,Denver,CO,60323,United States,consumer,2026-01-20 18:07:59,2026-01-20 18:07:59
+C00940,Casey,Stone,  CASEY.STONE940@EXAMPLE.COM ,696 Cedar Ave,Bristol,ENG,17383,UK,trade,2025/03/16 14:27:34,2025-03-16 14:27:34
+C00007,Hayden,Lane,hayden.lane7@example.com,361 Harbor Rd,Bristol,ENG,85748,GB,consumer,2026-01-30 02:51:19,2026-01-30 02:51:19
+C00252,Avery,Rowe,avery.rowe252@example.com,121 Willow Ct,Denver,CO,71112,US,consumer,2025-06-21 13:47:09,2026-04-22 07:39:26
+C00262,Dana,Hart,  DANA.HART262@EXAMPLE.COM ,876 Aspen Pl,Denver,CO,97823,United States,trade,2025-06-05T02:12:29,2026/01/15 19:46:17
+C01087,Avery,Shaw,avery.shaw1087@example.com,983 Harbor Rd,Raleigh,NC,37563,us,consumer,2026-06-18 20:52:45,2026-06-18T20:52:45
+C00525,Morgan,Thorne,morgan.thorne525@example.com,803 Juniper Dr,Raleigh,NC,17342,United States,consumer,2026/02/09 17:30:32,2026-02-09 17:30:32
+C00280,Jordan,Pike,jordan.pike280@example.com,378 Aspen Pl,Denver,CO,76207, united states ,consumer,2025-11-05T07:32:25,2025-11-05T07:32:25
+C00402,Sasha,Gale,sasha.gale402@example.com,823 Laurel St,Portland,OR,43776,USA,consumer,2026-02-22 19:14:45,2026/02/22 19:14:45
+C00092,Hayden,Yates,hayden.yates92@example.com,532 Elm Way,Halifax,NS,83516,canada ,consumer,2025-09-10 11:21:44,2025-09-10 11:21:44
+C00460,Hayden,Pike,hayden.pike460@example.com,542 Maple St,Calgary,AB,19225,CA,consumer,2025-08-25 01:11:29,2025-08-25 01:11:29
+C00343,Riley,Vale,riley.vale343@example.com,387 Maple St,Portland,OR,66165, united states ,consumer,2025-08-05 19:01:45,2025-08-05 19:01:45
+C01060,Dana,Shaw,dana.shaw1060@example.com,56 Elm Way,Austin,TX,13007,us,trade,2026-08-13 05:38:04,2026-08-13 05:38:04
+C01023,Riley,Hart,riley.hart1023@example.com,328 Cedar Ave,Leeds,ENG,61196,GB,consumer,2025-12-13 23:00:20,2025-12-13 23:00:20
+C00589,Sage,Yates,sage.yates589@example.com,812 Laurel St,Leeds,ENG,94332,GB,trade,2025-08-28 00:31:09,2025-08-28 00:31:09
+C00293,Quinn,Hale,quinn.hale293@example.com,364 Elm Way,Leeds,ENG,50250,UK,consumer,2025/11/23 14:10:36,2025-11-23 14:10:36
+C00412,Hayden,Yates,  HAYDEN.YATES412@EXAMPLE.COM ,404 Cedar Ave,Denver,CO,69925, united states ,consumer,2025/04/04 11:49:31,2025-04-04 11:49:31
+C00054,Rowan,Gale,rowan.gale54@example.com,887 Willow Ct,Portland,OR,45811, united states ,consumer,2025-04-07T16:22:56,2025-04-07 16:22:56
+C01139,Jordan,Wren,jordan.wren1139@example.com,55 Aspen Pl,Portland,OR,50084,us,consumer,2025-01-04 22:53:20,2025-01-04 22:53:20
+C00654,Avery,Yates,avery.yates654@example.com,708 Willow Ct,Bristol,ENG,28220,United Kingdom,consumer,2025-12-10 06:19:10,2025/12/10 06:19:10
+C01084,Emery,Frost,emery.frost1084@example.com,85 Cedar Ave,Calgary,AB,92239,canada ,consumer,2025/01/18 23:22:34,2025-01-18 23:22:34
+C00317,Emery,Yates,emery.yates317@example.com,116 Cedar Ave,Austin,TX,17686, united states ,trade,2025-05-04T19:20:44,2025/05/04 19:20:44
+C01022,Noor,Pike,noor.pike1022@example.com,939 Aspen Pl,Calgary,AB,96734,canada ,consumer,2025/10/14 16:45:20,2025-10-14 16:45:20
+C00136,Morgan,Hart,morgan.hart136@example.com,181 Laurel St,Bristol,ENG,87080,GB,consumer,2025-09-14 05:08:04,2026/05/10 10:41:17
+C00391,Emery,Wren,emery.wren391@example.com,184 Willow Ct,Bristol,ENG,83281,GB,trade,2026-03-08 00:17:50,2026-03-08 00:17:50
+C01092,Riley,Stone,riley.stone1092@example.com,494 Elm Way,Denver,CO,22054,United States,consumer,2025-09-28 17:30:21,2025-09-28 17:30:21
+C00657,Casey,Moss,casey.moss657@example.com,776 Juniper Dr,Calgary,AB,15572,Canada,consumer,2025-06-02 12:14:52,2025-06-02 12:14:52
+C00995,Sage,Frost,sage.frost995@example.com,90 Harbor Rd,Calgary,AB,27102,canada ,consumer,2026-05-04 23:49:24,2026-05-04 23:49:24
